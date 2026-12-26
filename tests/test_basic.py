@@ -16,6 +16,10 @@ APP = os.path.join(ROOT, "app")
 DOCS = os.path.join(ROOT, "docs")
 if APP not in sys.path:
     sys.path.insert(0, APP)
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
 
 DESIGN = ("白银之城这款游戏在我眼中是一款很适合静下心来游玩、代入剧情体验世界观和思考的游戏，可收集党和强迫症患者往往会因此烦恼。"
           "跟视频收集固然效率高，但有几个能忍住过剧情时或突然发现宝箱不开呢？（查漏简直是地狱）这样也破坏了本该有的惊喜感，"
