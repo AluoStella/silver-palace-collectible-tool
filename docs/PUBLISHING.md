@@ -89,7 +89,7 @@ git push origin v1.0.0
 
 - 标题：`v1.0.0`
 - 附件：`白银之城收集状态工具.exe`、`白银之城收集状态工具.zip`、`SHA256SUMS.txt`
-- Release notes：来自 `CHANGELOG.md` 顶部版本段（构建脚本生成到 `dist/RELEASE_NOTES.md`）
+- Release notes：`docs/RELEASE_INTRO.md` 产品介绍 + `CHANGELOG.md` 顶部版本段（构建脚本生成到 `dist/RELEASE_NOTES.md`）
 - 勾选 **Set as the latest release**
 
 ### 安全与社区

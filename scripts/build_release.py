@@ -45,8 +45,10 @@ def _read_version():
 
 def _extract_release_notes(version):
     p = os.path.join(ROOT, "CHANGELOG.md")
+    intro_path = os.path.join(ROOT, "docs", "RELEASE_INTRO.md")
+    intro = open(intro_path, encoding="utf-8").read().strip() + "\n\n" if os.path.isfile(intro_path) else ""
     if not os.path.isfile(p):
-        return "白银之城收集状态工具 v%s\n" % version
+        return intro + "白银之城收集状态工具 v%s\n" % version
     lines = open(p, encoding="utf-8").read().splitlines()
     out = []
     started = False
@@ -60,7 +62,7 @@ def _extract_release_notes(version):
         if started:
             out.append(ln)
     text = "\n".join(out).strip()
-    return (text + "\n") if text else ("白银之城收集状态工具 v%s\n" % version)
+    return intro + ((text + "\n") if text else ("白银之城收集状态工具 v%s\n" % version))
 
 
 def _sha256(path):

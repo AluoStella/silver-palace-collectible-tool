@@ -50,7 +50,7 @@ python scripts/build_release.py
 - `白银之城收集状态工具.exe`
 - `白银之城收集状态工具.zip`（内含同名文件夹）
 - `SHA256SUMS.txt`
-- `RELEASE_NOTES.md`（从 `CHANGELOG.md` 顶部版本段提取）
+- `RELEASE_NOTES.md`（`docs/RELEASE_INTRO.md` + `CHANGELOG.md` 顶部版本段）
 
 不希望重新运行测试时可加 `--skip-tests`。
 
