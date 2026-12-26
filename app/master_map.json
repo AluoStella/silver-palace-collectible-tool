@@ -1,0 +1,7129 @@
+{
+"BC0001": {
+"rule": "loot",
+"gameId": "106014",
+"itemId": "chest_white"
+},
+"BC0002": {
+"rule": "loot",
+"gameId": "106009",
+"itemId": "chest_white"
+},
+"BC0003": {
+"rule": "loot",
+"gameId": "106007",
+"itemId": "chest_white"
+},
+"BC0004": {
+"rule": "loot",
+"gameId": "106008",
+"itemId": "chest_white"
+},
+"BC0005": {
+"rule": "loot",
+"gameId": "106041",
+"itemId": "chest_white"
+},
+"BC0006": {
+"rule": "loot",
+"gameId": "106066",
+"itemId": "chest_white"
+},
+"BC0007": {
+"rule": "loot",
+"gameId": "106010",
+"itemId": "chest_white"
+},
+"BC0008": {
+"rule": "loot",
+"gameId": "106012",
+"itemId": "chest_white"
+},
+"BC0009": {
+"rule": "loot",
+"gameId": "106023",
+"itemId": "chest_white"
+},
+"BC0010": {
+"rule": "loot",
+"gameId": "106045",
+"itemId": "chest_white"
+},
+"BC0011": {
+"rule": "loot",
+"gameId": "106018",
+"itemId": "chest_white"
+},
+"BC0012": {
+"rule": "loot",
+"gameId": "106017",
+"itemId": "chest_white"
+},
+"BC0013": {
+"rule": "loot",
+"gameId": "106056",
+"itemId": "chest_white"
+},
+"BC0014": {
+"rule": "loot",
+"gameId": "106030",
+"itemId": "chest_white"
+},
+"BC0015": {
+"rule": "loot",
+"gameId": "106060",
+"itemId": "chest_white"
+},
+"BC0016": {
+"rule": "loot",
+"gameId": "106040",
+"itemId": "chest_white"
+},
+"BC0017": {
+"rule": "loot",
+"gameId": "106033",
+"itemId": "chest_white"
+},
+"BC0018": {
+"rule": "loot",
+"gameId": "106061",
+"itemId": "chest_white"
+},
+"BC0019": {
+"rule": "loot",
+"gameId": "106038",
+"itemId": "chest_white"
+},
+"BC0020": {
+"rule": "loot",
+"gameId": "106039",
+"itemId": "chest_white"
+},
+"BC0021": {
+"rule": "loot",
+"gameId": "106032",
+"itemId": "chest_white"
+},
+"BC0022": {
+"rule": "loot",
+"gameId": "106037",
+"itemId": "chest_white"
+},
+"BC0023": {
+"rule": "loot",
+"gameId": "106036",
+"itemId": "chest_white"
+},
+"BC0101": {
+"rule": "loot",
+"gameId": "109064",
+"itemId": "chest_white"
+},
+"BC0102": {
+"rule": "loot",
+"gameId": "109040",
+"itemId": "chest_white"
+},
+"BC0103": {
+"rule": "loot",
+"gameId": "101003",
+"itemId": "chest_white"
+},
+"BC0104": {
+"rule": "loot",
+"gameId": "109017",
+"itemId": "chest_white"
+},
+"BC0105": {
+"rule": "loot",
+"gameId": "109000",
+"itemId": "chest_white"
+},
+"BC0106": {
+"rule": "loot",
+"gameId": "109039",
+"itemId": "chest_white"
+},
+"BC0107": {
+"rule": "loot",
+"gameId": "101022",
+"itemId": "chest_white"
+},
+"BC0108": {
+"rule": "loot",
+"gameId": "109043",
+"itemId": "chest_white"
+},
+"BC0109": {
+"rule": "loot",
+"gameId": "109042",
+"itemId": "chest_white"
+},
+"BC0110": {
+"rule": "loot",
+"gameId": "109014",
+"itemId": "chest_white"
+},
+"BC0111": {
+"rule": "loot",
+"gameId": "109053",
+"itemId": "chest_white"
+},
+"BC0112": {
+"rule": "loot",
+"gameId": "101005",
+"itemId": "chest_white"
+},
+"BC0113": {
+"rule": "loot",
+"gameId": "109015",
+"itemId": "chest_white"
+},
+"BC0114": {
+"rule": "loot",
+"gameId": "109057",
+"itemId": "chest_white"
+},
+"BC0115": {
+"rule": "loot",
+"gameId": "109016",
+"itemId": "chest_white"
+},
+"BC0116": {
+"rule": "loot",
+"gameId": "101008",
+"itemId": "chest_white"
+},
+"BC0117": {
+"rule": "loot",
+"gameId": "109011",
+"itemId": "chest_white"
+},
+"BC0118": {
+"rule": "loot",
+"gameId": "109006",
+"itemId": "chest_white"
+},
+"BC0119": {
+"rule": "loot",
+"gameId": "101007",
+"itemId": "chest_white"
+},
+"BC0120": {
+"rule": "loot",
+"gameId": "109058",
+"itemId": "chest_white"
+},
+"BC0121": {
+"rule": "loot",
+"gameId": "101019",
+"itemId": "chest_white"
+},
+"BC0122": {
+"rule": "loot",
+"gameId": "109010",
+"itemId": "chest_white"
+},
+"BC0123": {
+"rule": "loot",
+"gameId": "109019",
+"itemId": "chest_white"
+},
+"BC0124": {
+"rule": "loot",
+"gameId": "109020",
+"itemId": "chest_white"
+},
+"BC0201": {
+"rule": "loot",
+"gameId": "108042",
+"itemId": "chest_white"
+},
+"BC0202": {
+"rule": "loot",
+"gameId": "108014",
+"itemId": "chest_white"
+},
+"BC0203": {
+"rule": "loot",
+"gameId": "108025",
+"itemId": "chest_white"
+},
+"BC0204": {
+"rule": "loot",
+"gameId": "108013",
+"itemId": "chest_white"
+},
+"BC0205": {
+"rule": "loot",
+"gameId": "108053",
+"itemId": "chest_white"
+},
+"BC0206": {
+"rule": "loot",
+"gameId": "108032",
+"itemId": "chest_white"
+},
+"BC0207": {
+"rule": "loot",
+"gameId": "108024",
+"itemId": "chest_white"
+},
+"BC0208": {
+"rule": "loot",
+"gameId": "108015",
+"itemId": "chest_white"
+},
+"BC0209": {
+"rule": "loot",
+"gameId": "108026",
+"itemId": "chest_white"
+},
+"BC0210": {
+"rule": "loot",
+"gameId": "108018",
+"itemId": "chest_white"
+},
+"BC0301": {
+"rule": "loot",
+"gameId": "110124",
+"itemId": "chest_white"
+},
+"BC0302": {
+"rule": "loot",
+"gameId": "110113",
+"itemId": "chest_white"
+},
+"BC0303": {
+"rule": "loot",
+"gameId": "110134",
+"itemId": "chest_white"
+},
+"BC0304": {
+"rule": "loot",
+"gameId": "110112",
+"itemId": "chest_white"
+},
+"BC0305": {
+"rule": "loot",
+"gameId": "110127",
+"itemId": "chest_white"
+},
+"BC0306": {
+"rule": "loot",
+"gameId": "110129",
+"itemId": "chest_white"
+},
+"BC0307": {
+"rule": "loot",
+"gameId": "110110",
+"itemId": "chest_white"
+},
+"BC0308": {
+"rule": "loot",
+"gameId": "110115",
+"itemId": "chest_white"
+},
+"BC0309": {
+"rule": "loot",
+"gameId": "110131",
+"itemId": "chest_white"
+},
+"BC0310": {
+"rule": "loot",
+"gameId": "110114",
+"itemId": "chest_white"
+},
+"BC0311": {
+"rule": "loot",
+"gameId": "110122",
+"itemId": "chest_white"
+},
+"BC0313": {
+"rule": "loot",
+"gameId": "110108",
+"itemId": "chest_white"
+},
+"BC0314": {
+"rule": "loot",
+"gameId": "110118",
+"itemId": "chest_white"
+},
+"BC0315": {
+"rule": "loot",
+"gameId": "110120",
+"itemId": "chest_white"
+},
+"BC0316": {
+"rule": "loot",
+"gameId": "110111",
+"itemId": "chest_white"
+},
+"BC0317": {
+"rule": "loot",
+"gameId": "110137",
+"itemId": "chest_white"
+},
+"BC0318": {
+"rule": "loot",
+"gameId": "110126",
+"itemId": "chest_white"
+},
+"BC0401": {
+"rule": "loot",
+"gameId": "103005",
+"itemId": "chest_white"
+},
+"BC0402": {
+"rule": "loot",
+"gameId": "103006",
+"itemId": "chest_white"
+},
+"BC0403": {
+"rule": "loot",
+"gameId": "103026",
+"itemId": "chest_white"
+},
+"BC0404": {
+"rule": "loot",
+"gameId": "103025",
+"itemId": "chest_white"
+},
+"BC0405": {
+"rule": "loot",
+"gameId": "103000",
+"itemId": "chest_white"
+},
+"BC0406": {
+"rule": "loot",
+"gameId": "103015",
+"itemId": "chest_white"
+},
+"BC0407": {
+"rule": "loot",
+"gameId": "103013",
+"itemId": "chest_white"
+},
+"BC0408": {
+"rule": "loot",
+"gameId": "103003",
+"itemId": "chest_white"
+},
+"BC0409": {
+"rule": "loot",
+"gameId": "103060",
+"itemId": "chest_white"
+},
+"BC0410": {
+"rule": "loot",
+"gameId": "103035",
+"itemId": "chest_white"
+},
+"BC0411": {
+"rule": "loot",
+"gameId": "103030",
+"itemId": "chest_white"
+},
+"BC0412": {
+"rule": "loot",
+"gameId": "103042",
+"itemId": "chest_white"
+},
+"BC0413": {
+"rule": "loot",
+"gameId": "103010",
+"itemId": "chest_white"
+},
+"BC0414": {
+"rule": "loot",
+"gameId": "103045",
+"itemId": "chest_white"
+},
+"BC0415": {
+"rule": "loot",
+"gameId": "103022",
+"itemId": "chest_white"
+},
+"BC0501": {
+"rule": "loot",
+"gameId": "104055",
+"itemId": "chest_white"
+},
+"BC0502": {
+"rule": "loot",
+"gameId": "104091",
+"itemId": "chest_white"
+},
+"BC0503": {
+"rule": "loot",
+"gameId": "104064",
+"itemId": "chest_white"
+},
+"BC0504": {
+"rule": "loot",
+"gameId": "102024",
+"itemId": "chest_white"
+},
+"BC0505": {
+"rule": "loot",
+"gameId": "104032",
+"itemId": "chest_white"
+},
+"BC0506": {
+"rule": "loot",
+"gameId": "102001",
+"itemId": "chest_white"
+},
+"BC0508": {
+"rule": "loot",
+"gameId": "102000",
+"itemId": "chest_white"
+},
+"BC0509": {
+"rule": "loot",
+"gameId": "104009",
+"itemId": "chest_white"
+},
+"BC0510": {
+"rule": "loot",
+"gameId": "104010",
+"itemId": "chest_white"
+},
+"BC0511": {
+"rule": "loot",
+"gameId": "104073",
+"itemId": "chest_white"
+},
+"BC0512": {
+"rule": "loot",
+"gameId": "104004",
+"itemId": "chest_white"
+},
+"BC0513": {
+"rule": "loot",
+"gameId": "104044",
+"itemId": "chest_white"
+},
+"BC0601": {
+"rule": "loot",
+"gameId": "105022",
+"itemId": "chest_white"
+},
+"BC0602": {
+"rule": "loot",
+"gameId": "105019",
+"itemId": "chest_white"
+},
+"BC0603": {
+"rule": "loot",
+"gameId": "105024",
+"itemId": "chest_white"
+},
+"BC0604": {
+"rule": "loot",
+"gameId": "105039",
+"itemId": "chest_white"
+},
+"BC0605": {
+"rule": "loot",
+"gameId": "105037",
+"itemId": "chest_white"
+},
+"BC0606": {
+"rule": "loot",
+"gameId": "105004",
+"itemId": "chest_white"
+},
+"BC0607": {
+"rule": "loot",
+"gameId": "105042",
+"itemId": "chest_white"
+},
+"BC0608": {
+"rule": "loot",
+"gameId": "105034",
+"itemId": "chest_white"
+},
+"BC0609": {
+"rule": "loot",
+"gameId": "105007",
+"itemId": "chest_white"
+},
+"BC0701": {
+"rule": "loot",
+"gameId": "101333",
+"itemId": "chest_white"
+},
+"BC0702": {
+"rule": "loot",
+"gameId": "101308",
+"itemId": "chest_white"
+},
+"BC0703": {
+"rule": "loot",
+"gameId": "101342",
+"itemId": "chest_white"
+},
+"BC0704": {
+"rule": "loot",
+"gameId": "101325",
+"itemId": "chest_white"
+},
+"BC0705": {
+"rule": "loot",
+"gameId": "101310",
+"itemId": "chest_white"
+},
+"BC0706": {
+"rule": "loot",
+"gameId": "101300",
+"itemId": "chest_white"
+},
+"BC0707": {
+"rule": "loot",
+"gameId": "101320",
+"itemId": "chest_white"
+},
+"BC0708": {
+"rule": "loot",
+"gameId": "101337",
+"itemId": "chest_white"
+},
+"BC0709": {
+"rule": "loot",
+"gameId": "101335",
+"itemId": "chest_white"
+},
+"BC0710": {
+"rule": "loot",
+"gameId": "101321",
+"itemId": "chest_white"
+},
+"BC0711": {
+"rule": "loot",
+"gameId": "101341",
+"itemId": "chest_white"
+},
+"BC0712": {
+"rule": "loot",
+"gameId": "101312",
+"itemId": "chest_white"
+},
+"BC0713": {
+"rule": "loot",
+"gameId": "101313",
+"itemId": "chest_white"
+},
+"BC0714": {
+"rule": "loot",
+"gameId": "101314",
+"itemId": "chest_white"
+},
+"BC0801": {
+"rule": "loot",
+"gameId": "107019",
+"itemId": "chest_white"
+},
+"BC0802": {
+"rule": "loot",
+"gameId": "107031",
+"itemId": "chest_white"
+},
+"BC0803": {
+"rule": "loot",
+"gameId": "107027",
+"itemId": "chest_white"
+},
+"BC0804": {
+"rule": "loot",
+"gameId": "107030",
+"itemId": "chest_white"
+},
+"BC0806": {
+"rule": "loot",
+"gameId": "107025",
+"itemId": "chest_white"
+},
+"BC0811": {
+"rule": "loot",
+"gameId": "107013",
+"itemId": "chest_white"
+},
+"BC0812": {
+"rule": "loot",
+"gameId": "107012",
+"itemId": "chest_white"
+},
+"BC0813": {
+"rule": "loot",
+"gameId": "107017",
+"itemId": "chest_white"
+},
+"BC0814": {
+"rule": "loot",
+"gameId": "107033",
+"itemId": "chest_white"
+},
+"BC0815": {
+"rule": "loot",
+"gameId": "107016",
+"itemId": "chest_white"
+},
+"BC0816": {
+"rule": "loot",
+"gameId": "107020",
+"itemId": "chest_white"
+},
+"BC0817": {
+"rule": "loot",
+"gameId": "107026",
+"itemId": "chest_white"
+},
+"BC0818": {
+"rule": "loot",
+"gameId": "107021",
+"itemId": "chest_white"
+},
+"BC0901": {
+"rule": "loot",
+"gameId": "111011",
+"itemId": "chest_white"
+},
+"BC0902": {
+"rule": "loot",
+"gameId": "111041",
+"itemId": "chest_white"
+},
+"BC0903": {
+"rule": "loot",
+"gameId": "111031",
+"itemId": "chest_white"
+},
+"BC0904": {
+"rule": "loot",
+"gameId": "111042",
+"itemId": "chest_white"
+},
+"BC0905": {
+"rule": "loot",
+"gameId": "111043",
+"itemId": "chest_white"
+},
+"BC0907": {
+"rule": "loot",
+"gameId": "111013",
+"itemId": "chest_white"
+},
+"BC0908": {
+"rule": "loot",
+"gameId": "111029",
+"itemId": "chest_white"
+},
+"BC0909": {
+"rule": "loot",
+"gameId": "111034",
+"itemId": "chest_white"
+},
+"BC0910": {
+"rule": "loot",
+"gameId": "111035",
+"itemId": "chest_white"
+},
+"BC0911": {
+"rule": "loot",
+"gameId": "111045",
+"itemId": "chest_white"
+},
+"BC0912": {
+"rule": "loot",
+"gameId": "111047",
+"itemId": "chest_white"
+},
+"BC0913": {
+"rule": "loot",
+"gameId": "111046",
+"itemId": "chest_white"
+},
+"BC1005": {
+"rule": "loot",
+"gameId": "100021",
+"itemId": "chest_white"
+},
+"BC1006": {
+"rule": "loot",
+"gameId": "100048",
+"itemId": "chest_white"
+},
+"BC1007": {
+"rule": "loot",
+"gameId": "100049",
+"itemId": "chest_white"
+},
+"BC1008": {
+"rule": "loot",
+"gameId": "100024",
+"itemId": "chest_white"
+},
+"BC1009": {
+"rule": "loot",
+"gameId": "100026",
+"itemId": "chest_white"
+},
+"BC1012": {
+"rule": "loot",
+"gameId": "100037",
+"itemId": "chest_white"
+},
+"BC1101": {
+"rule": "loot",
+"gameId": "112017",
+"itemId": "chest_white"
+},
+"BC1102": {
+"rule": "loot",
+"gameId": "112005",
+"itemId": "chest_white"
+},
+"BC1103": {
+"rule": "loot",
+"gameId": "112060",
+"itemId": "chest_white"
+},
+"BC1104": {
+"rule": "loot",
+"gameId": "112038",
+"itemId": "chest_white"
+},
+"BC1105": {
+"rule": "loot",
+"gameId": "112007",
+"itemId": "chest_white"
+},
+"BC1106": {
+"rule": "loot",
+"gameId": "112039",
+"itemId": "chest_white"
+},
+"BC1107": {
+"rule": "loot",
+"gameId": "112047",
+"itemId": "chest_white"
+},
+"BC1108": {
+"rule": "loot",
+"gameId": "112021",
+"itemId": "chest_white"
+},
+"BC1109": {
+"rule": "loot",
+"gameId": "112025",
+"itemId": "chest_white"
+},
+"BC1110": {
+"rule": "loot",
+"gameId": "112027",
+"itemId": "chest_white"
+},
+"BC1201": {
+"rule": "loot",
+"gameId": "101350",
+"itemId": "chest_white"
+},
+"BC1202": {
+"rule": "loot",
+"gameId": "101351",
+"itemId": "chest_white"
+},
+"BC1203": {
+"rule": "loot",
+"gameId": "101352",
+"itemId": "chest_white"
+},
+"BC1204": {
+"rule": "loot",
+"gameId": "101353",
+"itemId": "chest_white"
+},
+"BC1205": {
+"rule": "loot",
+"gameId": "101354",
+"itemId": "chest_white"
+},
+"BC1206": {
+"rule": "loot",
+"gameId": "105502",
+"itemId": "chest_white"
+},
+"BC1207": {
+"rule": "loot",
+"gameId": "111600",
+"itemId": "chest_white"
+},
+"BC1208": {
+"rule": "loot",
+"gameId": "111601",
+"itemId": "chest_white"
+},
+"BC1209": {
+"rule": "loot",
+"gameId": "111602",
+"itemId": "chest_white"
+},
+"BC1210": {
+"rule": "loot",
+"gameId": "111603",
+"itemId": "chest_white"
+},
+"BC1211": {
+"rule": "loot",
+"gameId": "111604",
+"itemId": "chest_white"
+},
+"BC1212": {
+"rule": "loot",
+"gameId": "111605",
+"itemId": "chest_white"
+},
+"BC1213": {
+"rule": "loot",
+"gameId": "111606",
+"itemId": "chest_white"
+},
+"BC1214": {
+"rule": "loot",
+"gameId": "111607",
+"itemId": "chest_white"
+},
+"BC1215": {
+"rule": "loot",
+"gameId": "111608",
+"itemId": "chest_white"
+},
+"BC1216": {
+"rule": "loot",
+"gameId": "111631",
+"itemId": "chest_white"
+},
+"BC1217": {
+"rule": "loot",
+"gameId": "111640",
+"itemId": "chest_white"
+},
+"BC1218": {
+"rule": "loot",
+"gameId": "111641",
+"itemId": "chest_white"
+},
+"BC1219": {
+"rule": "loot",
+"gameId": "115503",
+"itemId": "chest_white"
+},
+"BC1220": {
+"rule": "loot",
+"gameId": "115504",
+"itemId": "chest_white"
+},
+"BC1221": {
+"rule": "loot",
+"gameId": "115505",
+"itemId": "chest_white"
+},
+"BC1301": {
+"rule": "loot",
+"gameId": "109059",
+"itemId": "chest_white"
+},
+"BC1302": {
+"rule": "loot",
+"gameId": "109062",
+"itemId": "chest_white"
+},
+"BC1303": {
+"rule": "loot",
+"gameId": "109065",
+"itemId": "chest_white"
+},
+"BC1304": {
+"rule": "loot",
+"gameId": "109076",
+"itemId": "chest_white"
+},
+"BC1401": {
+"rule": "loot",
+"gameId": "106070",
+"itemId": "chest_white"
+},
+"BC1402": {
+"rule": "loot",
+"gameId": "106071",
+"itemId": "chest_white"
+},
+"BC1501": {
+"rule": "loot",
+"gameId": "111304083",
+"itemId": "chest_white"
+},
+"FC0001": {
+"rule": "loot",
+"gameId": "106042",
+"itemId": "Chest_Medium"
+},
+"FC0002": {
+"rule": "loot",
+"gameId": "106003",
+"itemId": "Chest_Medium"
+},
+"FC0003": {
+"rule": "loot",
+"gameId": "106004",
+"itemId": "Chest_Medium"
+},
+"FC0004": {
+"rule": "loot",
+"gameId": "106046",
+"itemId": "Chest_Medium"
+},
+"FC0005": {
+"rule": "loot",
+"gameId": "106006",
+"itemId": "Chest_Medium"
+},
+"FC0006": {
+"rule": "loot",
+"gameId": "106005",
+"itemId": "Chest_Medium"
+},
+"FC0101": {
+"rule": "loot",
+"gameId": "101004",
+"itemId": "Chest_Medium"
+},
+"FC0102": {
+"rule": "loot",
+"gameId": "109034",
+"itemId": "Chest_Medium"
+},
+"FC0103": {
+"rule": "loot",
+"gameId": "109049",
+"itemId": "Chest_Medium"
+},
+"FC0104": {
+"rule": "loot",
+"gameId": "109035",
+"itemId": "Chest_Medium"
+},
+"FC0201": {
+"rule": "loot",
+"gameId": "108006",
+"itemId": "Chest_Medium"
+},
+"FC0202": {
+"rule": "loot",
+"gameId": "108005",
+"itemId": "Chest_Medium"
+},
+"FC0203": {
+"rule": "loot",
+"gameId": "108009",
+"itemId": "Chest_Medium"
+},
+"FC0204": {
+"rule": "loot",
+"gameId": "108007",
+"itemId": "Chest_Medium"
+},
+"FC0205": {
+"rule": "loot",
+"gameId": "108001",
+"itemId": "Chest_Medium"
+},
+"FC0206": {
+"rule": "loot",
+"gameId": "108002",
+"itemId": "Chest_Medium"
+},
+"FC0207": {
+"rule": "loot",
+"gameId": "108012",
+"itemId": "Chest_Medium"
+},
+"FC0301": {
+"rule": "loot",
+"gameId": "110203",
+"itemId": "Chest_Medium"
+},
+"FC0302": {
+"rule": "loot",
+"gameId": "110005",
+"itemId": "Chest_Medium"
+},
+"FC0303": {
+"rule": "loot",
+"gameId": "110103",
+"itemId": "Chest_Medium"
+},
+"FC0304": {
+"rule": "loot",
+"gameId": "110107",
+"itemId": "Chest_Medium"
+},
+"FC0305": {
+"rule": "loot",
+"gameId": "110139",
+"itemId": "Chest_Medium"
+},
+"FC0306": {
+"rule": "loot",
+"gameId": "110202",
+"itemId": "Chest_Medium"
+},
+"FC0307": {
+"rule": "loot",
+"gameId": "110006",
+"itemId": "Chest_Medium"
+},
+"FC0308": {
+"rule": "loot",
+"gameId": "110007",
+"itemId": "Chest_Medium"
+},
+"FC0309": {
+"rule": "loot",
+"gameId": "110201",
+"itemId": "Chest_Medium"
+},
+"FC0401": {
+"rule": "loot",
+"gameId": "103001",
+"itemId": "Chest_Medium"
+},
+"FC0402": {
+"rule": "loot",
+"gameId": "103016",
+"itemId": "Chest_Medium"
+},
+"FC0403": {
+"rule": "loot",
+"gameId": "103062",
+"itemId": "Chest_Medium"
+},
+"FC0404": {
+"rule": "loot",
+"gameId": "103039",
+"itemId": "Chest_Medium"
+},
+"FC0405": {
+"rule": "loot",
+"gameId": "103063",
+"itemId": "Chest_Medium"
+},
+"FC0406": {
+"rule": "loot",
+"gameId": "103064",
+"itemId": "Chest_Medium"
+},
+"FC0407": {
+"rule": "loot",
+"gameId": "103040",
+"itemId": "Chest_Medium"
+},
+"FC0408": {
+"rule": "loot",
+"gameId": "103014",
+"itemId": "Chest_Medium"
+},
+"FC0409": {
+"rule": "loot",
+"gameId": "103029",
+"itemId": "Chest_Medium"
+},
+"FC0410": {
+"rule": "loot",
+"gameId": "103041",
+"itemId": "Chest_Medium"
+},
+"FC0501": {
+"rule": "loot",
+"gameId": "104016",
+"itemId": "Chest_Medium"
+},
+"FC0502": {
+"rule": "loot",
+"gameId": "102050",
+"itemId": "Chest_Medium"
+},
+"FC0503": {
+"rule": "loot",
+"gameId": "104039",
+"itemId": "Chest_Medium"
+},
+"FC0504": {
+"rule": "loot",
+"gameId": "102026",
+"itemId": "Chest_Medium"
+},
+"FC0505": {
+"rule": "loot",
+"gameId": "104084",
+"itemId": "Chest_Medium"
+},
+"FC0506": {
+"rule": "loot",
+"gameId": "102025",
+"itemId": "Chest_Medium"
+},
+"FC0507": {
+"rule": "loot",
+"gameId": "104081",
+"itemId": "Chest_Medium"
+},
+"FC0508": {
+"rule": "loot",
+"gameId": "104058",
+"itemId": "Chest_Medium"
+},
+"FC0509": {
+"rule": "loot",
+"gameId": "104089",
+"itemId": "Chest_Medium"
+},
+"FC0510": {
+"rule": "loot",
+"gameId": "104040",
+"itemId": "Chest_Medium"
+},
+"FC0601": {
+"rule": "loot",
+"gameId": "105043",
+"itemId": "Chest_Medium"
+},
+"FC0602": {
+"rule": "loot",
+"gameId": "105000",
+"itemId": "Chest_Medium"
+},
+"FC0603": {
+"rule": "loot",
+"gameId": "105035",
+"itemId": "Chest_Medium"
+},
+"FC0605": {
+"rule": "loot",
+"gameId": "105044",
+"itemId": "Chest_Medium"
+},
+"FC0606": {
+"rule": "loot",
+"gameId": "105036",
+"itemId": "Chest_Medium"
+},
+"FC0701": {
+"rule": "loot",
+"gameId": "11261003",
+"itemId": "Chest_Medium"
+},
+"FC0702": {
+"rule": "loot",
+"gameId": "101107",
+"itemId": "Chest_Medium"
+},
+"FC0703": {
+"rule": "loot",
+"gameId": "11261002",
+"itemId": "Chest_Medium"
+},
+"FC0704": {
+"rule": "loot",
+"gameId": "101106",
+"itemId": "Chest_Medium"
+},
+"FC0705": {
+"rule": "loot",
+"gameId": "101203",
+"itemId": "Chest_Medium"
+},
+"FC0706": {
+"rule": "loot",
+"gameId": "11261004",
+"itemId": "Chest_Medium"
+},
+"FC0707": {
+"rule": "loot",
+"gameId": "11261005",
+"itemId": "Chest_Medium"
+},
+"FC0708": {
+"rule": "loot",
+"gameId": "101105",
+"itemId": "Chest_Medium"
+},
+"FC0709": {
+"rule": "loot",
+"gameId": "101204",
+"itemId": "Chest_Medium"
+},
+"FC0710": {
+"rule": "loot",
+"gameId": "11261001",
+"itemId": "Chest_Medium"
+},
+"FC0711": {
+"rule": "loot",
+"gameId": "101205",
+"itemId": "Chest_Medium"
+},
+"FC0712": {
+"rule": "loot",
+"gameId": "101104",
+"itemId": "Chest_Medium"
+},
+"FC0713": {
+"rule": "loot",
+"gameId": "101108",
+"itemId": "Chest_Medium"
+},
+"FC0714": {
+"rule": "loot",
+"gameId": "101109",
+"itemId": "Chest_Medium"
+},
+"FC0801": {
+"rule": "loot",
+"gameId": "107015",
+"itemId": "Chest_Medium"
+},
+"FC0802": {
+"rule": "loot",
+"gameId": "107041",
+"itemId": "Chest_Medium"
+},
+"FC0803": {
+"rule": "loot",
+"gameId": "107002",
+"itemId": "Chest_Medium"
+},
+"FC0804": {
+"rule": "loot",
+"gameId": "107004",
+"itemId": "Chest_Medium"
+},
+"FC0805": {
+"rule": "loot",
+"gameId": "107044",
+"itemId": "Chest_Medium"
+},
+"FC0806": {
+"rule": "loot",
+"gameId": "107042",
+"itemId": "Chest_Medium"
+},
+"FC0809": {
+"rule": "loot",
+"gameId": "107001",
+"itemId": "Chest_Medium"
+},
+"FC0901": {
+"rule": "loot",
+"gameId": "111010",
+"itemId": "Chest_Medium"
+},
+"FC0902": {
+"rule": "loot",
+"gameId": "111007",
+"itemId": "Chest_Medium"
+},
+"FC0903": {
+"rule": "loot",
+"gameId": "111018",
+"itemId": "Chest_Medium"
+},
+"FC0904": {
+"rule": "loot",
+"gameId": "111027",
+"itemId": "Chest_Medium"
+},
+"FC0905": {
+"rule": "loot",
+"gameId": "111002",
+"itemId": "Chest_Medium"
+},
+"FC0906": {
+"rule": "loot",
+"gameId": "111053",
+"itemId": "Chest_Medium"
+},
+"FC0907": {
+"rule": "loot",
+"gameId": "111009",
+"itemId": "Chest_Medium"
+},
+"FC0908": {
+"rule": "loot",
+"gameId": "111033",
+"itemId": "Chest_Medium"
+},
+"FC0909": {
+"rule": "loot",
+"gameId": "111022",
+"itemId": "Chest_Medium"
+},
+"FC0910": {
+"rule": "loot",
+"gameId": "111003",
+"itemId": "Chest_Medium"
+},
+"FC0911": {
+"rule": "loot",
+"gameId": "111004",
+"itemId": "Chest_Medium"
+},
+"FC0912": {
+"rule": "loot",
+"gameId": "111008",
+"itemId": "Chest_Medium"
+},
+"FC0913": {
+"rule": "loot",
+"gameId": "111052",
+"itemId": "Chest_Medium"
+},
+"FC0914": {
+"rule": "loot",
+"gameId": "111050",
+"itemId": "Chest_Medium"
+},
+"FC0915": {
+"rule": "loot",
+"gameId": "111005",
+"itemId": "Chest_Medium"
+},
+"FC0916": {
+"rule": "loot",
+"gameId": "111049",
+"itemId": "Chest_Medium"
+},
+"FC0917": {
+"rule": "loot",
+"gameId": "111051",
+"itemId": "Chest_Medium"
+},
+"FC1002": {
+"rule": "loot",
+"gameId": "100003",
+"itemId": "Chest_Medium"
+},
+"FC1003": {
+"rule": "loot",
+"gameId": "100002",
+"itemId": "Chest_Medium"
+},
+"FC1004": {
+"rule": "loot",
+"gameId": "100001",
+"itemId": "Chest_Medium"
+},
+"FC1005": {
+"rule": "loot",
+"gameId": "100062",
+"itemId": "Chest_Medium"
+},
+"FC1007": {
+"rule": "loot",
+"gameId": "100063",
+"itemId": "Chest_Medium"
+},
+"FC1008": {
+"rule": "loot",
+"gameId": "100059",
+"itemId": "Chest_Medium"
+},
+"FC1009": {
+"rule": "loot",
+"gameId": "100004",
+"itemId": "Chest_Medium"
+},
+"FC1010": {
+"rule": "loot",
+"gameId": "100060",
+"itemId": "Chest_Medium"
+},
+"FC1013": {
+"rule": "loot",
+"gameId": "100061",
+"itemId": "Chest_Medium"
+},
+"FC1014": {
+"rule": "loot",
+"gameId": "100058",
+"itemId": "Chest_Medium"
+},
+"FC1101": {
+"rule": "loot",
+"gameId": "112057",
+"itemId": "Chest_Medium"
+},
+"FC1102": {
+"rule": "loot",
+"gameId": "112058",
+"itemId": "Chest_Medium"
+},
+"FC1103": {
+"rule": "loot",
+"gameId": "112048",
+"itemId": "Chest_Medium"
+},
+"FC1104": {
+"rule": "loot",
+"gameId": "112001",
+"itemId": "Chest_Medium"
+},
+"FC1105": {
+"rule": "loot",
+"gameId": "112715",
+"itemId": "Chest_Medium"
+},
+"FC1106": {
+"rule": "loot",
+"gameId": "112028",
+"itemId": "Chest_Medium"
+},
+"FC1201": {
+"rule": "loot",
+"gameId": "101151",
+"itemId": "Chest_Medium"
+},
+"FC1202": {
+"rule": "loot",
+"gameId": "101152",
+"itemId": "Chest_Medium"
+},
+"FC1203": {
+"rule": "loot",
+"gameId": "101153",
+"itemId": "Chest_Medium"
+},
+"FC1204": {
+"rule": "loot",
+"gameId": "101154",
+"itemId": "Chest_Medium"
+},
+"FC1205": {
+"rule": "loot",
+"gameId": "105500",
+"itemId": "Chest_Medium"
+},
+"FC1206": {
+"rule": "loot",
+"gameId": "105501",
+"itemId": "Chest_Medium"
+},
+"FC1207": {
+"rule": "loot",
+"gameId": "111612",
+"itemId": "Chest_Medium"
+},
+"FC1208": {
+"rule": "loot",
+"gameId": "111613",
+"itemId": "Chest_Medium"
+},
+"FC1209": {
+"rule": "loot",
+"gameId": "111614",
+"itemId": "Chest_Medium"
+},
+"FC1210": {
+"rule": "loot",
+"gameId": "111651",
+"itemId": "Chest_Medium"
+},
+"FC1211": {
+"rule": "loot",
+"gameId": "111652",
+"itemId": "Chest_Medium"
+},
+"FC1212": {
+"rule": "loot",
+"gameId": "111653",
+"itemId": "Chest_Medium"
+},
+"FC1213": {
+"rule": "loot",
+"gameId": "115506",
+"itemId": "Chest_Medium"
+},
+"FC1214": {
+"rule": "loot",
+"gameId": "115507",
+"itemId": "Chest_Medium"
+},
+"FC1301": {
+"rule": "loot",
+"gameId": "109071",
+"itemId": "Chest_Medium"
+},
+"FC1302": {
+"rule": "loot",
+"gameId": "109075",
+"itemId": "Chest_Medium"
+},
+"FC1401": {
+"rule": "loot",
+"gameId": "106068",
+"itemId": "Chest_Medium"
+},
+"FC1402": {
+"rule": "loot",
+"gameId": "106069",
+"itemId": "Chest_Medium"
+},
+"FC1501": {
+"rule": "loot",
+"gameId": "11130404",
+"itemId": "Chest_Medium"
+},
+"FC1502": {
+"rule": "loot",
+"gameId": "111304082",
+"itemId": "Chest_Medium"
+},
+"LC0001": {
+"rule": "loot",
+"gameId": "106058",
+"itemId": "chest_gold"
+},
+"LC0003": {
+"rule": "loot",
+"gameId": "106057",
+"itemId": "chest_gold"
+},
+"LC0101": {
+"rule": "loot",
+"gameId": "109052",
+"itemId": "chest_gold"
+},
+"LC0102": {
+"rule": "loot",
+"gameId": "109054",
+"itemId": "chest_gold"
+},
+"LC0201": {
+"rule": "loot",
+"gameId": "108004",
+"itemId": "chest_gold"
+},
+"LC0202": {
+"rule": "loot",
+"gameId": "108003",
+"itemId": "chest_gold"
+},
+"LC0301": {
+"rule": "loot",
+"gameId": "110101",
+"itemId": "chest_gold"
+},
+"LC0303": {
+"rule": "loot",
+"gameId": "110102",
+"itemId": "chest_gold"
+},
+"LC0401": {
+"rule": "loot",
+"gameId": "103061",
+"itemId": "chest_gold"
+},
+"LC0402": {
+"rule": "loot",
+"gameId": "103047",
+"itemId": "chest_gold"
+},
+"LC0501": {
+"rule": "loot",
+"gameId": "104095",
+"itemId": "chest_gold"
+},
+"LC0502": {
+"rule": "loot",
+"gameId": "104096",
+"itemId": "chest_gold"
+},
+"LC0601": {
+"rule": "loot",
+"gameId": "105014",
+"itemId": "chest_gold"
+},
+"LC0701": {
+"rule": "loot",
+"gameId": "101200",
+"itemId": "chest_gold"
+},
+"LC0702": {
+"rule": "loot",
+"gameId": "101201",
+"itemId": "chest_gold"
+},
+"LC0703": {
+"rule": "loot",
+"gameId": "101202",
+"itemId": "chest_gold"
+},
+"LC0801": {
+"rule": "loot",
+"gameId": "107005",
+"itemId": "chest_gold"
+},
+"LC0901": {
+"rule": "loot",
+"gameId": "111001",
+"itemId": "chest_gold"
+},
+"LC0902": {
+"rule": "loot",
+"gameId": "111014",
+"itemId": "chest_gold"
+},
+"LC0903": {
+"rule": "loot",
+"gameId": "111024",
+"itemId": "chest_gold"
+},
+"LC1001": {
+"rule": "loot",
+"gameId": "100006",
+"itemId": "chest_gold"
+},
+"LC1002": {
+"rule": "loot",
+"gameId": "100005",
+"itemId": "chest_gold"
+},
+"LC1101": {
+"rule": "loot",
+"gameId": "112051",
+"itemId": "chest_gold"
+},
+"LC1201": {
+"rule": "loot",
+"gameId": "111621",
+"itemId": "chest_gold"
+},
+"LC1202": {
+"rule": "loot",
+"gameId": "111623",
+"itemId": "chest_gold"
+},
+"LC1203": {
+"rule": "loot",
+"gameId": "111661",
+"itemId": "chest_gold"
+},
+"LC1204": {
+"rule": "loot",
+"gameId": "111662",
+"itemId": "chest_gold"
+},
+"LC1205": {
+"rule": "loot",
+"gameId": "111663",
+"itemId": "chest_gold"
+},
+"LC1206": {
+"rule": "loot",
+"gameId": "111664",
+"itemId": "chest_gold"
+},
+"LC1207": {
+"rule": "loot",
+"gameId": "111665",
+"itemId": "chest_gold"
+},
+"LC1208": {
+"rule": "loot",
+"gameId": "111666",
+"itemId": "chest_gold"
+},
+"LC1209": {
+"rule": "loot",
+"gameId": "115508",
+"itemId": "chest_gold"
+},
+"LC1401": {
+"rule": "loot",
+"gameId": "106072",
+"itemId": "chest_gold"
+},
+"LC1501": {
+"rule": "loot",
+"gameId": "111304081",
+"itemId": "chest_gold"
+},
+"LP0001": {
+"rule": "loot",
+"gameId": "406007",
+"itemId": "explore_LostPackage"
+},
+"LP0002": {
+"rule": "loot",
+"gameId": "406001",
+"itemId": "explore_LostPackage"
+},
+"LP0003": {
+"rule": "loot",
+"gameId": "406017",
+"itemId": "explore_LostPackage"
+},
+"LP0004": {
+"rule": "loot",
+"gameId": "406003",
+"itemId": "explore_LostPackage"
+},
+"LP0005": {
+"rule": "loot",
+"gameId": "406005",
+"itemId": "explore_LostPackage"
+},
+"LP0006": {
+"rule": "loot",
+"gameId": "406011",
+"itemId": "explore_LostPackage"
+},
+"LP0007": {
+"rule": "loot",
+"gameId": "406016",
+"itemId": "explore_LostPackage"
+},
+"LP0008": {
+"rule": "loot",
+"gameId": "406018",
+"itemId": "explore_LostPackage"
+},
+"LP0009": {
+"rule": "loot",
+"gameId": "406010",
+"itemId": "explore_LostPackage"
+},
+"LP0010": {
+"rule": "loot",
+"gameId": "406008",
+"itemId": "explore_LostPackage"
+},
+"LP0011": {
+"rule": "loot",
+"gameId": "406015",
+"itemId": "explore_LostPackage"
+},
+"LP0012": {
+"rule": "loot",
+"gameId": "406012",
+"itemId": "explore_LostPackage"
+},
+"LP0013": {
+"rule": "loot",
+"gameId": "406013",
+"itemId": "explore_LostPackage"
+},
+"LP0014": {
+"rule": "loot",
+"gameId": "406014",
+"itemId": "explore_LostPackage"
+},
+"LP0015": {
+"rule": "loot",
+"gameId": "406004",
+"itemId": "explore_LostPackage"
+},
+"LP0016": {
+"rule": "loot",
+"gameId": "406006",
+"itemId": "explore_LostPackage"
+},
+"LP0017": {
+"rule": "loot",
+"gameId": "406002",
+"itemId": "explore_LostPackage"
+},
+"LP0018": {
+"rule": "loot",
+"gameId": "406009",
+"itemId": "explore_LostPackage"
+},
+"LP0101": {
+"rule": "loot",
+"gameId": "409002",
+"itemId": "explore_LostPackage"
+},
+"LP0102": {
+"rule": "loot",
+"gameId": "409011",
+"itemId": "explore_LostPackage"
+},
+"LP0103": {
+"rule": "loot",
+"gameId": "409003",
+"itemId": "explore_LostPackage"
+},
+"LP0104": {
+"rule": "loot",
+"gameId": "409001",
+"itemId": "explore_LostPackage"
+},
+"LP0105": {
+"rule": "loot",
+"gameId": "409004",
+"itemId": "explore_LostPackage"
+},
+"LP0106": {
+"rule": "loot",
+"gameId": "409005",
+"itemId": "explore_LostPackage"
+},
+"LP0107": {
+"rule": "loot",
+"gameId": "409012",
+"itemId": "explore_LostPackage"
+},
+"LP0108": {
+"rule": "loot",
+"gameId": "409010",
+"itemId": "explore_LostPackage"
+},
+"LP0109": {
+"rule": "loot",
+"gameId": "409006",
+"itemId": "explore_LostPackage"
+},
+"LP0110": {
+"rule": "loot",
+"gameId": "409007",
+"itemId": "explore_LostPackage"
+},
+"LP0111": {
+"rule": "loot",
+"gameId": "409009",
+"itemId": "explore_LostPackage"
+},
+"LP0112": {
+"rule": "loot",
+"gameId": "409008",
+"itemId": "explore_LostPackage"
+},
+"LP0201": {
+"rule": "loot",
+"gameId": "408002",
+"itemId": "explore_LostPackage"
+},
+"LP0202": {
+"rule": "loot",
+"gameId": "408007",
+"itemId": "explore_LostPackage"
+},
+"LP0203": {
+"rule": "loot",
+"gameId": "408008",
+"itemId": "explore_LostPackage"
+},
+"LP0204": {
+"rule": "loot",
+"gameId": "408003",
+"itemId": "explore_LostPackage"
+},
+"LP0205": {
+"rule": "loot",
+"gameId": "408001",
+"itemId": "explore_LostPackage"
+},
+"LP0206": {
+"rule": "loot",
+"gameId": "408004",
+"itemId": "explore_LostPackage"
+},
+"LP0207": {
+"rule": "loot",
+"gameId": "408005",
+"itemId": "explore_LostPackage"
+},
+"LP0208": {
+"rule": "loot",
+"gameId": "408006",
+"itemId": "explore_LostPackage"
+},
+"LP0301": {
+"rule": "loot",
+"gameId": "310013",
+"itemId": "explore_LostPackage"
+},
+"LP0302": {
+"rule": "loot",
+"gameId": "310009",
+"itemId": "explore_LostPackage"
+},
+"LP0303": {
+"rule": "loot",
+"gameId": "310010",
+"itemId": "explore_LostPackage"
+},
+"LP0304": {
+"rule": "loot",
+"gameId": "310008",
+"itemId": "explore_LostPackage"
+},
+"LP0305": {
+"rule": "loot",
+"gameId": "310001",
+"itemId": "explore_LostPackage"
+},
+"LP0306": {
+"rule": "loot",
+"gameId": "310003",
+"itemId": "explore_LostPackage"
+},
+"LP0307": {
+"rule": "loot",
+"gameId": "310004",
+"itemId": "explore_LostPackage"
+},
+"LP0308": {
+"rule": "loot",
+"gameId": "310002",
+"itemId": "explore_LostPackage"
+},
+"LP0309": {
+"rule": "loot",
+"gameId": "310007",
+"itemId": "explore_LostPackage"
+},
+"LP0310": {
+"rule": "loot",
+"gameId": "310005",
+"itemId": "explore_LostPackage"
+},
+"LP0311": {
+"rule": "loot",
+"gameId": "310006",
+"itemId": "explore_LostPackage"
+},
+"LP0401": {
+"rule": "loot",
+"gameId": "403011",
+"itemId": "explore_LostPackage"
+},
+"LP0402": {
+"rule": "loot",
+"gameId": "403013",
+"itemId": "explore_LostPackage"
+},
+"LP0403": {
+"rule": "loot",
+"gameId": "403014",
+"itemId": "explore_LostPackage"
+},
+"LP0404": {
+"rule": "loot",
+"gameId": "403015",
+"itemId": "explore_LostPackage"
+},
+"LP0405": {
+"rule": "loot",
+"gameId": "403007",
+"itemId": "explore_LostPackage"
+},
+"LP0406": {
+"rule": "loot",
+"gameId": "403004",
+"itemId": "explore_LostPackage"
+},
+"LP0407": {
+"rule": "loot",
+"gameId": "403006",
+"itemId": "explore_LostPackage"
+},
+"LP0408": {
+"rule": "loot",
+"gameId": "403005",
+"itemId": "explore_LostPackage"
+},
+"LP0409": {
+"rule": "loot",
+"gameId": "403001",
+"itemId": "explore_LostPackage"
+},
+"LP0410": {
+"rule": "loot",
+"gameId": "403008",
+"itemId": "explore_LostPackage"
+},
+"LP0411": {
+"rule": "loot",
+"gameId": "403003",
+"itemId": "explore_LostPackage"
+},
+"LP0412": {
+"rule": "loot",
+"gameId": "403012",
+"itemId": "explore_LostPackage"
+},
+"LP0413": {
+"rule": "loot",
+"gameId": "403002",
+"itemId": "explore_LostPackage"
+},
+"LP0414": {
+"rule": "loot",
+"gameId": "403009",
+"itemId": "explore_LostPackage"
+},
+"LP0415": {
+"rule": "loot",
+"gameId": "403016",
+"itemId": "explore_LostPackage"
+},
+"LP0416": {
+"rule": "loot",
+"gameId": "403010",
+"itemId": "explore_LostPackage"
+},
+"LP0501": {
+"rule": "loot",
+"gameId": "104052",
+"itemId": "explore_LostPackage"
+},
+"LP0502": {
+"rule": "loot",
+"gameId": "104030",
+"itemId": "explore_LostPackage"
+},
+"LP0503": {
+"rule": "loot",
+"gameId": "104105",
+"itemId": "explore_LostPackage"
+},
+"LP0504": {
+"rule": "loot",
+"gameId": "102009",
+"itemId": "explore_LostPackage"
+},
+"LP0505": {
+"rule": "loot",
+"gameId": "104103",
+"itemId": "explore_LostPackage"
+},
+"LP0506": {
+"rule": "loot",
+"gameId": "104079",
+"itemId": "explore_LostPackage"
+},
+"LP0507": {
+"rule": "loot",
+"gameId": "104018",
+"itemId": "explore_LostPackage"
+},
+"LP0508": {
+"rule": "loot",
+"gameId": "102027",
+"itemId": "explore_LostPackage"
+},
+"LP0509": {
+"rule": "loot",
+"gameId": "104098",
+"itemId": "explore_LostPackage"
+},
+"LP0510": {
+"rule": "loot",
+"gameId": "104049",
+"itemId": "explore_LostPackage"
+},
+"LP0511": {
+"rule": "loot",
+"gameId": "104090",
+"itemId": "explore_LostPackage"
+},
+"LP0512": {
+"rule": "loot",
+"gameId": "104104",
+"itemId": "explore_LostPackage"
+},
+"LP0513": {
+"rule": "loot",
+"gameId": "104025",
+"itemId": "explore_LostPackage"
+},
+"LP0514": {
+"rule": "loot",
+"gameId": "104203",
+"itemId": "explore_LostPackage"
+},
+"LP0515": {
+"rule": "loot",
+"gameId": "104106",
+"itemId": "explore_LostPackage"
+},
+"LP0601": {
+"rule": "loot",
+"gameId": "405000",
+"itemId": "explore_LostPackage"
+},
+"LP0602": {
+"rule": "loot",
+"gameId": "405006",
+"itemId": "explore_LostPackage"
+},
+"LP0603": {
+"rule": "loot",
+"gameId": "405005",
+"itemId": "explore_LostPackage"
+},
+"LP0604": {
+"rule": "loot",
+"gameId": "405001",
+"itemId": "explore_LostPackage"
+},
+"LP0605": {
+"rule": "loot",
+"gameId": "405004",
+"itemId": "explore_LostPackage"
+},
+"LP0606": {
+"rule": "loot",
+"gameId": "405008",
+"itemId": "explore_LostPackage"
+},
+"LP0607": {
+"rule": "loot",
+"gameId": "405007",
+"itemId": "explore_LostPackage"
+},
+"LP0608": {
+"rule": "loot",
+"gameId": "405003",
+"itemId": "explore_LostPackage"
+},
+"LP0609": {
+"rule": "loot",
+"gameId": "405009",
+"itemId": "explore_LostPackage"
+},
+"LP0610": {
+"rule": "loot",
+"gameId": "405002",
+"itemId": "explore_LostPackage"
+},
+"LP0701": {
+"rule": "loot",
+"gameId": "401013",
+"itemId": "explore_LostPackage"
+},
+"LP0702": {
+"rule": "loot",
+"gameId": "401002",
+"itemId": "explore_LostPackage"
+},
+"LP0703": {
+"rule": "loot",
+"gameId": "401010",
+"itemId": "explore_LostPackage"
+},
+"LP0704": {
+"rule": "loot",
+"gameId": "401001",
+"itemId": "explore_LostPackage"
+},
+"LP0705": {
+"rule": "loot",
+"gameId": "401004",
+"itemId": "explore_LostPackage"
+},
+"LP0706": {
+"rule": "loot",
+"gameId": "401009",
+"itemId": "explore_LostPackage"
+},
+"LP0707": {
+"rule": "loot",
+"gameId": "401003",
+"itemId": "explore_LostPackage"
+},
+"LP0708": {
+"rule": "loot",
+"gameId": "401005",
+"itemId": "explore_LostPackage"
+},
+"LP0709": {
+"rule": "loot",
+"gameId": "401014",
+"itemId": "explore_LostPackage"
+},
+"LP0710": {
+"rule": "loot",
+"gameId": "401008",
+"itemId": "explore_LostPackage"
+},
+"LP0711": {
+"rule": "loot",
+"gameId": "401006",
+"itemId": "explore_LostPackage"
+},
+"LP0712": {
+"rule": "loot",
+"gameId": "401011",
+"itemId": "explore_LostPackage"
+},
+"LP0713": {
+"rule": "loot",
+"gameId": "401007",
+"itemId": "explore_LostPackage"
+},
+"LP0714": {
+"rule": "loot",
+"gameId": "401012",
+"itemId": "explore_LostPackage"
+},
+"LP0715": {
+"rule": "loot",
+"gameId": "401000",
+"itemId": "explore_LostPackage"
+},
+"LP0801": {
+"rule": "loot",
+"gameId": "107038",
+"itemId": "explore_LostPackage"
+},
+"LP0802": {
+"rule": "loot",
+"gameId": "107037",
+"itemId": "explore_LostPackage"
+},
+"LP0803": {
+"rule": "loot",
+"gameId": "107035",
+"itemId": "explore_LostPackage"
+},
+"LP0804": {
+"rule": "loot",
+"gameId": "107039",
+"itemId": "explore_LostPackage"
+},
+"LP0805": {
+"rule": "loot",
+"gameId": "107049",
+"itemId": "explore_LostPackage"
+},
+"LP0806": {
+"rule": "loot",
+"gameId": "107034",
+"itemId": "explore_LostPackage"
+},
+"LP0807": {
+"rule": "loot",
+"gameId": "107036",
+"itemId": "explore_LostPackage"
+},
+"LP0808": {
+"rule": "loot",
+"gameId": "107040",
+"itemId": "explore_LostPackage"
+},
+"LP0809": {
+"rule": "loot",
+"gameId": "107051",
+"itemId": "explore_LostPackage"
+},
+"LP0810": {
+"rule": "loot",
+"gameId": "107050",
+"itemId": "explore_LostPackage"
+},
+"LP0901": {
+"rule": "loot",
+"gameId": "411008",
+"itemId": "explore_LostPackage"
+},
+"LP0902": {
+"rule": "loot",
+"gameId": "411003",
+"itemId": "explore_LostPackage"
+},
+"LP0903": {
+"rule": "loot",
+"gameId": "411007",
+"itemId": "explore_LostPackage"
+},
+"LP0904": {
+"rule": "loot",
+"gameId": "411006",
+"itemId": "explore_LostPackage"
+},
+"LP0905": {
+"rule": "loot",
+"gameId": "411010",
+"itemId": "explore_LostPackage"
+},
+"LP0906": {
+"rule": "loot",
+"gameId": "411009",
+"itemId": "explore_LostPackage"
+},
+"LP0907": {
+"rule": "loot",
+"gameId": "411001",
+"itemId": "explore_LostPackage"
+},
+"LP0908": {
+"rule": "loot",
+"gameId": "411005",
+"itemId": "explore_LostPackage"
+},
+"LP0909": {
+"rule": "loot",
+"gameId": "411004",
+"itemId": "explore_LostPackage"
+},
+"LP0910": {
+"rule": "loot",
+"gameId": "411002",
+"itemId": "explore_LostPackage"
+},
+"LP1001": {
+"rule": "loot",
+"gameId": "100134",
+"itemId": "explore_LostPackage"
+},
+"LP1002": {
+"rule": "loot",
+"gameId": "100050",
+"itemId": "explore_LostPackage"
+},
+"LP1003": {
+"rule": "loot",
+"gameId": "100057",
+"itemId": "explore_LostPackage"
+},
+"LP1004": {
+"rule": "loot",
+"gameId": "100051",
+"itemId": "explore_LostPackage"
+},
+"LP1005": {
+"rule": "loot",
+"gameId": "100133",
+"itemId": "explore_LostPackage"
+},
+"LP1006": {
+"rule": "loot",
+"gameId": "100055",
+"itemId": "explore_LostPackage"
+},
+"LP1007": {
+"rule": "loot",
+"gameId": "100054",
+"itemId": "explore_LostPackage"
+},
+"LP1008": {
+"rule": "loot",
+"gameId": "100052",
+"itemId": "explore_LostPackage"
+},
+"LP1009": {
+"rule": "loot",
+"gameId": "100053",
+"itemId": "explore_LostPackage"
+},
+"LP1010": {
+"rule": "loot",
+"gameId": "100056",
+"itemId": "explore_LostPackage"
+},
+"LP1101": {
+"rule": "loot",
+"gameId": "112204",
+"itemId": "explore_LostPackage"
+},
+"LP1102": {
+"rule": "loot",
+"gameId": "112200",
+"itemId": "explore_LostPackage"
+},
+"LP1103": {
+"rule": "loot",
+"gameId": "112206",
+"itemId": "explore_LostPackage"
+},
+"LP1104": {
+"rule": "loot",
+"gameId": "112201",
+"itemId": "explore_LostPackage"
+},
+"LP1105": {
+"rule": "loot",
+"gameId": "112208",
+"itemId": "explore_LostPackage"
+},
+"LP1106": {
+"rule": "loot",
+"gameId": "112207",
+"itemId": "explore_LostPackage"
+},
+"LP1107": {
+"rule": "loot",
+"gameId": "112209",
+"itemId": "explore_LostPackage"
+},
+"LP1108": {
+"rule": "loot",
+"gameId": "112202",
+"itemId": "explore_LostPackage"
+},
+"LP1109": {
+"rule": "loot",
+"gameId": "112205",
+"itemId": "explore_LostPackage"
+},
+"LP1110": {
+"rule": "loot",
+"gameId": "112203",
+"itemId": "explore_LostPackage"
+},
+"LP1201": {
+"rule": "loot",
+"gameId": "115509",
+"itemId": "explore_LostPackage"
+},
+"LP1202": {
+"rule": "loot",
+"gameId": "115510",
+"itemId": "explore_LostPackage"
+},
+"LP1203": {
+"rule": "loot",
+"gameId": "115511",
+"itemId": "explore_LostPackage"
+},
+"MB0001": {
+"rule": "loot",
+"gameId": "206010",
+"itemId": "MailBox"
+},
+"MB0002": {
+"rule": "loot",
+"gameId": "206013",
+"itemId": "MailBox"
+},
+"MB0003": {
+"rule": "loot",
+"gameId": "206011",
+"itemId": "MailBox"
+},
+"MB0004": {
+"rule": "loot",
+"gameId": "206006",
+"itemId": "MailBox"
+},
+"MB0005": {
+"rule": "loot",
+"gameId": "206001",
+"itemId": "MailBox"
+},
+"MB0006": {
+"rule": "loot",
+"gameId": "206002",
+"itemId": "MailBox"
+},
+"MB0007": {
+"rule": "loot",
+"gameId": "206003",
+"itemId": "MailBox"
+},
+"MB0101": {
+"rule": "loot",
+"gameId": "201000",
+"itemId": "MailBox"
+},
+"MB0102": {
+"rule": "loot",
+"gameId": "209005",
+"itemId": "MailBox"
+},
+"MB0103": {
+"rule": "loot",
+"gameId": "209011",
+"itemId": "MailBox"
+},
+"MB0104": {
+"rule": "loot",
+"gameId": "209003",
+"itemId": "MailBox"
+},
+"MB0105": {
+"rule": "loot",
+"gameId": "201021",
+"itemId": "MailBox"
+},
+"MB0106": {
+"rule": "loot",
+"gameId": "209007",
+"itemId": "MailBox"
+},
+"MB0201": {
+"rule": "loot",
+"gameId": "108069",
+"itemId": "MailBox"
+},
+"MB0202": {
+"rule": "loot",
+"gameId": "108065",
+"itemId": "MailBox"
+},
+"MB0203": {
+"rule": "loot",
+"gameId": "108060",
+"itemId": "MailBox"
+},
+"MB0204": {
+"rule": "loot",
+"gameId": "108066",
+"itemId": "MailBox"
+},
+"MB0205": {
+"rule": "loot",
+"gameId": "108063",
+"itemId": "MailBox"
+},
+"MB0206": {
+"rule": "loot",
+"gameId": "108068",
+"itemId": "MailBox"
+},
+"MB0301": {
+"rule": "loot",
+"gameId": "210009",
+"itemId": "MailBox"
+},
+"MB0302": {
+"rule": "loot",
+"gameId": "210008",
+"itemId": "MailBox"
+},
+"MB0303": {
+"rule": "loot",
+"gameId": "210003",
+"itemId": "MailBox"
+},
+"MB0304": {
+"rule": "loot",
+"gameId": "210002",
+"itemId": "MailBox"
+},
+"MB0305": {
+"rule": "loot",
+"gameId": "210006",
+"itemId": "MailBox"
+},
+"MB0401": {
+"rule": "loot",
+"gameId": "303008",
+"itemId": "MailBox"
+},
+"MB0402": {
+"rule": "loot",
+"gameId": "303009",
+"itemId": "MailBox"
+},
+"MB0403": {
+"rule": "loot",
+"gameId": "303010",
+"itemId": "MailBox"
+},
+"MB0404": {
+"rule": "loot",
+"gameId": "303004",
+"itemId": "MailBox"
+},
+"MB0405": {
+"rule": "loot",
+"gameId": "303007",
+"itemId": "MailBox"
+},
+"MB0406": {
+"rule": "loot",
+"gameId": "303003",
+"itemId": "MailBox"
+},
+"MB0501": {
+"rule": "loot",
+"gameId": "204015",
+"itemId": "MailBox"
+},
+"MB0502": {
+"rule": "loot",
+"gameId": "204011",
+"itemId": "MailBox"
+},
+"MB0503": {
+"rule": "loot",
+"gameId": "204002",
+"itemId": "MailBox"
+},
+"MB0504": {
+"rule": "loot",
+"gameId": "204001",
+"itemId": "MailBox"
+},
+"MB0505": {
+"rule": "loot",
+"gameId": "204004",
+"itemId": "MailBox"
+},
+"MB0506": {
+"rule": "loot",
+"gameId": "204003",
+"itemId": "MailBox"
+},
+"MB0507": {
+"rule": "loot",
+"gameId": "204019",
+"itemId": "MailBox"
+},
+"MB0601": {
+"rule": "loot",
+"gameId": "205003",
+"itemId": "MailBox"
+},
+"MB0602": {
+"rule": "loot",
+"gameId": "205002",
+"itemId": "MailBox"
+},
+"MB0603": {
+"rule": "loot",
+"gameId": "205001",
+"itemId": "MailBox"
+},
+"MB0701": {
+"rule": "loot",
+"gameId": "101406",
+"itemId": "MailBox"
+},
+"MB0702": {
+"rule": "loot",
+"gameId": "101413",
+"itemId": "MailBox"
+},
+"MB0703": {
+"rule": "loot",
+"gameId": "101407",
+"itemId": "MailBox"
+},
+"MB0704": {
+"rule": "loot",
+"gameId": "101412",
+"itemId": "MailBox"
+},
+"MB0705": {
+"rule": "loot",
+"gameId": "101402",
+"itemId": "MailBox"
+},
+"MB0706": {
+"rule": "loot",
+"gameId": "101401",
+"itemId": "MailBox"
+},
+"MB0707": {
+"rule": "loot",
+"gameId": "101409",
+"itemId": "MailBox"
+},
+"MB0801": {
+"rule": "loot",
+"gameId": "107011",
+"itemId": "MailBox"
+},
+"MB0802": {
+"rule": "loot",
+"gameId": "107009",
+"itemId": "MailBox"
+},
+"MB0803": {
+"rule": "loot",
+"gameId": "107006",
+"itemId": "MailBox"
+},
+"MB0901": {
+"rule": "loot",
+"gameId": "211007",
+"itemId": "MailBox"
+},
+"MB0902": {
+"rule": "loot",
+"gameId": "211006",
+"itemId": "MailBox"
+},
+"MB0903": {
+"rule": "loot",
+"gameId": "211001",
+"itemId": "MailBox"
+},
+"MB0904": {
+"rule": "loot",
+"gameId": "211003",
+"itemId": "MailBox"
+},
+"MB0905": {
+"rule": "loot",
+"gameId": "211004",
+"itemId": "MailBox"
+},
+"MB1001": {
+"rule": "loot",
+"gameId": "100018",
+"itemId": "MailBox"
+},
+"MB1002": {
+"rule": "loot",
+"gameId": "100016",
+"itemId": "MailBox"
+},
+"MB1003": {
+"rule": "loot",
+"gameId": "100020",
+"itemId": "MailBox"
+},
+"MB1004": {
+"rule": "loot",
+"gameId": "100014",
+"itemId": "MailBox"
+},
+"MB1101": {
+"rule": "loot",
+"gameId": "112707",
+"itemId": "MailBox"
+},
+"MB1102": {
+"rule": "loot",
+"gameId": "112706",
+"itemId": "MailBox"
+},
+"MB1103": {
+"rule": "loot",
+"gameId": "112704",
+"itemId": "MailBox"
+},
+"MB1104": {
+"rule": "loot",
+"gameId": "112701",
+"itemId": "MailBox"
+},
+"MB1105": {
+"rule": "loot",
+"gameId": "112712",
+"itemId": "MailBox"
+},
+"NT0001": {
+"rule": "loot",
+"gameId": "40092",
+"itemId": "gather_notice"
+},
+"NT0002": {
+"rule": "loot",
+"gameId": "40094",
+"itemId": "gather_notice"
+},
+"NT0003": {
+"rule": "loot",
+"gameId": "40095",
+"itemId": "gather_notice"
+},
+"NT0301": {
+"rule": "loot",
+"gameId": "40115",
+"itemId": "gather_notice"
+},
+"NT0501": {
+"rule": "loot",
+"gameId": "40002",
+"itemId": "gather_notice"
+},
+"NT0502": {
+"rule": "loot",
+"gameId": "4014001",
+"itemId": "gather_notice"
+},
+"NT0701": {
+"rule": "loot",
+"gameId": "4007401",
+"itemId": "gather_notice"
+},
+"NT0702": {
+"rule": "loot",
+"gameId": "4007501",
+"itemId": "gather_notice"
+},
+"PH0001": {
+"rule": "loot",
+"gameId": "506003",
+"itemId": "gather_phonograph"
+},
+"PH0002": {
+"rule": "loot",
+"gameId": "506004",
+"itemId": "gather_phonograph"
+},
+"PH0101": {
+"rule": "loot",
+"gameId": "509003",
+"itemId": "gather_phonograph"
+},
+"PH0201": {
+"rule": "loot",
+"gameId": "108072",
+"itemId": "gather_phonograph"
+},
+"PH0301": {
+"rule": "loot",
+"gameId": "510002",
+"itemId": "gather_phonograph"
+},
+"PH0401": {
+"rule": "loot",
+"gameId": "503202",
+"itemId": "gather_phonograph"
+},
+"PH0402": {
+"rule": "loot",
+"gameId": "503100",
+"itemId": "gather_phonograph"
+},
+"PH0501": {
+"rule": "loot",
+"gameId": "104056",
+"itemId": "gather_phonograph"
+},
+"PH0601": {
+"rule": "loot",
+"gameId": "105046",
+"itemId": "gather_phonograph"
+},
+"PH0602": {
+"rule": "loot",
+"gameId": "105045",
+"itemId": "gather_phonograph"
+},
+"PH0701": {
+"rule": "loot",
+"gameId": "101501",
+"itemId": "gather_phonograph"
+},
+"PH0702": {
+"rule": "loot",
+"gameId": "101502",
+"itemId": "gather_phonograph"
+},
+"PH0801": {
+"rule": "loot",
+"gameId": "107045",
+"itemId": "gather_phonograph"
+},
+"PH0901": {
+"rule": "loot",
+"gameId": "1511001",
+"itemId": "gather_phonograph"
+},
+"PH1002": {
+"rule": "loot",
+"gameId": "100130",
+"itemId": "gather_phonograph"
+},
+"PH1101": {
+"rule": "loot",
+"gameId": "1123501",
+"itemId": "gather_phonograph"
+},
+"PP0001": {
+"rule": "loot",
+"gameId": "40097",
+"itemId": "gather_paper"
+},
+"PP0002": {
+"rule": "loot",
+"gameId": "40096",
+"itemId": "gather_paper"
+},
+"PP0003": {
+"rule": "loot",
+"gameId": "40091",
+"itemId": "gather_paper"
+},
+"PP0004": {
+"rule": "loot",
+"gameId": "40093",
+"itemId": "gather_paper"
+},
+"PP0005": {
+"rule": "loot",
+"gameId": "40090",
+"itemId": "gather_paper"
+},
+"PP0101": {
+"rule": "loot",
+"gameId": "40078",
+"itemId": "gather_paper"
+},
+"PP0102": {
+"rule": "loot",
+"gameId": "40077",
+"itemId": "gather_paper"
+},
+"PP0103": {
+"rule": "loot",
+"gameId": "40099",
+"itemId": "gather_paper"
+},
+"PP0203": {
+"rule": "loot",
+"gameId": "40127",
+"itemId": "gather_paper"
+},
+"PP0204": {
+"rule": "loot",
+"gameId": "40128",
+"itemId": "gather_paper"
+},
+"PP0205": {
+"rule": "loot",
+"gameId": "40131",
+"itemId": "gather_paper"
+},
+"PP0301": {
+"rule": "loot",
+"gameId": "40084",
+"itemId": "gather_paper"
+},
+"PP0302": {
+"rule": "loot",
+"gameId": "40113",
+"itemId": "gather_paper"
+},
+"PP0401": {
+"rule": "loot",
+"gameId": "4001101",
+"itemId": "gather_paper"
+},
+"PP0501": {
+"rule": "loot",
+"gameId": "40000",
+"itemId": "gather_paper"
+},
+"PP0502": {
+"rule": "loot",
+"gameId": "40003",
+"itemId": "gather_paper"
+},
+"PP0503": {
+"rule": "loot",
+"gameId": "40001",
+"itemId": "gather_paper"
+},
+"PP0504": {
+"rule": "loot",
+"gameId": "11120801",
+"itemId": "gather_paper"
+},
+"PP0505": {
+"rule": "loot",
+"gameId": "4014101",
+"itemId": "gather_paper"
+},
+"PP0601": {
+"rule": "loot",
+"gameId": "11210801",
+"itemId": "gather_paper"
+},
+"PP0701": {
+"rule": "loot",
+"gameId": "40082",
+"itemId": "gather_paper"
+},
+"PP0702": {
+"rule": "loot",
+"gameId": "40083",
+"itemId": "gather_paper"
+},
+"PP0801": {
+"rule": "loot",
+"gameId": "40108",
+"itemId": "gather_paper"
+},
+"PP0802": {
+"rule": "loot",
+"gameId": "40109",
+"itemId": "gather_paper"
+},
+"PP0901": {
+"rule": "loot",
+"gameId": "4002301",
+"itemId": "gather_paper"
+},
+"PP0902": {
+"rule": "loot",
+"gameId": "4007301",
+"itemId": "gather_paper"
+},
+"PP0903": {
+"rule": "loot",
+"gameId": "4002201",
+"itemId": "gather_paper"
+},
+"PP0904": {
+"rule": "loot",
+"gameId": "40100",
+"itemId": "gather_paper"
+},
+"PP0905": {
+"rule": "loot",
+"gameId": "40104",
+"itemId": "gather_paper"
+},
+"PP1001": {
+"rule": "loot",
+"gameId": "4001801",
+"itemId": "gather_paper"
+},
+"PP1002": {
+"rule": "loot",
+"gameId": "11230801",
+"itemId": "gather_paper"
+},
+"PP1003": {
+"rule": "loot",
+"gameId": "11230802",
+"itemId": "gather_paper"
+},
+"PP1004": {
+"rule": "loot",
+"gameId": "40118",
+"itemId": "gather_paper"
+},
+"PP1101": {
+"rule": "loot",
+"gameId": "4006001",
+"itemId": "gather_paper"
+},
+"PP1102": {
+"rule": "loot",
+"gameId": "4006201",
+"itemId": "gather_paper"
+},
+"PP1103": {
+"rule": "loot",
+"gameId": "4006101",
+"itemId": "gather_paper"
+},
+"PP1104": {
+"rule": "loot",
+"gameId": "4001301",
+"itemId": "gather_paper"
+},
+"PP1105": {
+"rule": "loot",
+"gameId": "4005801",
+"itemId": "gather_paper"
+},
+"PP1106": {
+"rule": "loot",
+"gameId": "4005901",
+"itemId": "gather_paper"
+},
+"PP1201": {
+"rule": "loot",
+"gameId": "40135",
+"itemId": "gather_paper"
+},
+"PP1202": {
+"rule": "loot",
+"gameId": "40132",
+"itemId": "gather_paper"
+},
+"PP1203": {
+"rule": "loot",
+"gameId": "40136",
+"itemId": "gather_paper"
+},
+"PP1401": {
+"rule": "loot",
+"gameId": "40133",
+"itemId": "gather_paper"
+},
+"PP1402": {
+"rule": "loot",
+"gameId": "40134",
+"itemId": "gather_paper"
+},
+"PT0001": {
+"rule": "loot",
+"gameId": "506002",
+"itemId": "gather_painting"
+},
+"PT0002": {
+"rule": "loot",
+"gameId": "506001",
+"itemId": "gather_painting"
+},
+"PT0101": {
+"rule": "loot",
+"gameId": "509002",
+"itemId": "gather_painting"
+},
+"PT0102": {
+"rule": "loot",
+"gameId": "509001",
+"itemId": "gather_painting"
+},
+"PT0201": {
+"rule": "loot",
+"gameId": "108071",
+"itemId": "gather_painting"
+},
+"PT0202": {
+"rule": "loot",
+"gameId": "108070",
+"itemId": "gather_painting"
+},
+"PT0301": {
+"rule": "loot",
+"gameId": "510000",
+"itemId": "gather_painting"
+},
+"PT0302": {
+"rule": "loot",
+"gameId": "510001",
+"itemId": "gather_painting"
+},
+"PT0401": {
+"rule": "loot",
+"gameId": "503201",
+"itemId": "gather_painting"
+},
+"PT0402": {
+"rule": "loot",
+"gameId": "503200",
+"itemId": "gather_painting"
+},
+"PT0501": {
+"rule": "loot",
+"gameId": "104041",
+"itemId": "gather_painting"
+},
+"PT0502": {
+"rule": "loot",
+"gameId": "104083",
+"itemId": "gather_painting"
+},
+"PT0601": {
+"rule": "loot",
+"gameId": "105047",
+"itemId": "gather_painting"
+},
+"PT0701": {
+"rule": "loot",
+"gameId": "2010319",
+"itemId": "gather_painting"
+},
+"PT0702": {
+"rule": "loot",
+"gameId": "101046",
+"itemId": "gather_painting"
+},
+"PT0703": {
+"rule": "loot",
+"gameId": "2010320",
+"itemId": "gather_painting"
+},
+"PT0801": {
+"rule": "loot",
+"gameId": "107046",
+"itemId": "gather_painting"
+},
+"PT0901": {
+"rule": "loot",
+"gameId": "1511004",
+"itemId": "gather_painting"
+},
+"PT0902": {
+"rule": "loot",
+"gameId": "1511003",
+"itemId": "gather_painting"
+},
+"PT0903": {
+"rule": "loot",
+"gameId": "1511002",
+"itemId": "gather_painting"
+},
+"PT1001": {
+"rule": "loot",
+"gameId": "100131",
+"itemId": "gather_painting"
+},
+"PT1101": {
+"rule": "loot",
+"gameId": "1123401",
+"itemId": "gather_painting"
+},
+"SF0001": {
+"rule": "loot",
+"gameId": "106019",
+"itemId": "chest_safe"
+},
+"SF0002": {
+"rule": "loot",
+"gameId": "106049",
+"itemId": "chest_safe"
+},
+"SF0101": {
+"rule": "loot",
+"gameId": "109067",
+"itemId": "chest_safe"
+},
+"SF0203": {
+"rule": "loot",
+"gameId": "108073",
+"itemId": "chest_safe"
+},
+"SF0205": {
+"rule": "loot",
+"gameId": "108011",
+"itemId": "chest_safe"
+},
+"SF0207": {
+"rule": "loot",
+"gameId": "108008",
+"itemId": "chest_safe"
+},
+"SF0208": {
+"rule": "loot",
+"gameId": "108020",
+"itemId": "chest_safe"
+},
+"SF0301": {
+"rule": "loot",
+"gameId": "110204",
+"itemId": "chest_safe"
+},
+"SF0403": {
+"rule": "loot",
+"gameId": "103068",
+"itemId": "chest_safe"
+},
+"SF0502": {
+"rule": "loot",
+"gameId": "104077",
+"itemId": "chest_safe"
+},
+"SF0503": {
+"rule": "loot",
+"gameId": "104208",
+"itemId": "chest_safe"
+},
+"SF0601": {
+"rule": "loot",
+"gameId": "105052",
+"itemId": "chest_safe"
+},
+"SF0602": {
+"rule": "loot",
+"gameId": "105051",
+"itemId": "chest_safe"
+},
+"SF0603": {
+"rule": "loot",
+"gameId": "105053",
+"itemId": "chest_safe"
+},
+"SF0605": {
+"rule": "loot",
+"gameId": "105049",
+"itemId": "chest_safe"
+},
+"SF0606": {
+"rule": "loot",
+"gameId": "105048",
+"itemId": "chest_safe"
+},
+"SF0702": {
+"rule": "loot",
+"gameId": "101505",
+"itemId": "chest_safe"
+},
+"SF0703": {
+"rule": "loot",
+"gameId": "101506",
+"itemId": "chest_safe"
+},
+"SF0706": {
+"rule": "loot",
+"gameId": "101500",
+"itemId": "chest_safe"
+},
+"SF0801": {
+"rule": "loot",
+"gameId": "107052",
+"itemId": "chest_safe"
+},
+"SF0802": {
+"rule": "loot",
+"gameId": "107048",
+"itemId": "chest_safe"
+},
+"SF0901": {
+"rule": "loot",
+"gameId": "111054",
+"itemId": "chest_safe"
+},
+"SF0902": {
+"rule": "loot",
+"gameId": "111044",
+"itemId": "chest_safe"
+},
+"SF0903": {
+"rule": "loot",
+"gameId": "111056",
+"itemId": "chest_safe"
+},
+"SF0904": {
+"rule": "loot",
+"gameId": "111059",
+"itemId": "chest_safe"
+},
+"SF0905": {
+"rule": "loot",
+"gameId": "111058",
+"itemId": "chest_safe"
+},
+"SF1001": {
+"rule": "loot",
+"gameId": "100135",
+"itemId": "chest_safe"
+},
+"SF1101": {
+"rule": "loot",
+"gameId": "102062",
+"itemId": "chest_safe"
+},
+"SF1102": {
+"rule": "loot",
+"gameId": "112714",
+"itemId": "chest_safe"
+},
+"SF1105": {
+"rule": "loot",
+"gameId": "112061",
+"itemId": "chest_safe"
+},
+"SF1106": {
+"rule": "loot",
+"gameId": "112716",
+"itemId": "chest_safe"
+},
+"SF1205": {
+"rule": "loot",
+"gameId": "111060",
+"itemId": "chest_safe"
+},
+"SK0001": {
+"rule": "loot",
+"gameId": "306004",
+"itemId": "chest_sky"
+},
+"SK0002": {
+"rule": "loot",
+"gameId": "306002",
+"itemId": "chest_sky"
+},
+"SK0003": {
+"rule": "loot",
+"gameId": "306001",
+"itemId": "chest_sky"
+},
+"SK0101": {
+"rule": "loot",
+"gameId": "309004",
+"itemId": "chest_sky"
+},
+"SK0102": {
+"rule": "loot",
+"gameId": "309003",
+"itemId": "chest_sky"
+},
+"SK0103": {
+"rule": "loot",
+"gameId": "309005",
+"itemId": "chest_sky"
+},
+"SK0104": {
+"rule": "loot",
+"gameId": "309007",
+"itemId": "chest_sky"
+},
+"SK0201": {
+"rule": "loot",
+"gameId": "308006",
+"itemId": "chest_sky"
+},
+"SK0202": {
+"rule": "loot",
+"gameId": "308002",
+"itemId": "chest_sky"
+},
+"SK0203": {
+"rule": "loot",
+"gameId": "308003",
+"itemId": "chest_sky"
+},
+"SK0301": {
+"rule": "loot",
+"gameId": "310015",
+"itemId": "chest_sky"
+},
+"SK0302": {
+"rule": "loot",
+"gameId": "310014",
+"itemId": "chest_sky"
+},
+"SK0303": {
+"rule": "loot",
+"gameId": "310012",
+"itemId": "chest_sky"
+},
+"SK0401": {
+"rule": "loot",
+"gameId": "103059",
+"itemId": "chest_sky"
+},
+"SK0402": {
+"rule": "loot",
+"gameId": "103057",
+"itemId": "chest_sky"
+},
+"SK0501": {
+"rule": "loot",
+"gameId": "103067",
+"itemId": "chest_sky"
+},
+"SK0502": {
+"rule": "loot",
+"gameId": "304003",
+"itemId": "chest_sky"
+},
+"SK0503": {
+"rule": "loot",
+"gameId": "304006",
+"itemId": "chest_sky"
+},
+"SK0601": {
+"rule": "loot",
+"gameId": "305100",
+"itemId": "chest_sky"
+},
+"SK0701": {
+"rule": "loot",
+"gameId": "301004",
+"itemId": "chest_sky"
+},
+"SK0702": {
+"rule": "loot",
+"gameId": "301003",
+"itemId": "chest_sky"
+},
+"SK0703": {
+"rule": "loot",
+"gameId": "301001",
+"itemId": "chest_sky"
+},
+"SK0801": {
+"rule": "loot",
+"gameId": "307100",
+"itemId": "chest_sky"
+},
+"SK0901": {
+"rule": "loot",
+"gameId": "311101",
+"itemId": "chest_sky"
+},
+"SK0902": {
+"rule": "loot",
+"gameId": "311102",
+"itemId": "chest_sky"
+},
+"SK0903": {
+"rule": "loot",
+"gameId": "311103",
+"itemId": "chest_sky"
+},
+"SK1001": {
+"rule": "loot",
+"gameId": "300103",
+"itemId": "chest_sky"
+},
+"SK1002": {
+"rule": "loot",
+"gameId": "300101",
+"itemId": "chest_sky"
+},
+"SK1101": {
+"rule": "loot",
+"gameId": "312103",
+"itemId": "chest_sky"
+},
+"SK1102": {
+"rule": "loot",
+"gameId": "312101",
+"itemId": "chest_sky"
+},
+"TP0701": {
+"rule": "pin",
+"tp": 11262404,
+"itemId": "explore_pin"
+},
+"TP0702": {
+"rule": "pin",
+"tp": 11262401,
+"itemId": "explore_pin"
+},
+"TP1202": {
+"rule": "pin",
+"tp": 11242410,
+"itemId": "explore_pin"
+},
+"TP1205": {
+"rule": "pin",
+"tp": 11262410,
+"itemId": "explore_pin"
+},
+"TP1201": {
+"rule": "pin",
+"tp": 11212403,
+"itemId": "explore_pin"
+},
+"TP1203": {
+"rule": "pin",
+"tp": 11262415,
+"itemId": "explore_pin"
+},
+"TP1204": {
+"rule": "pin",
+"tp": 11262416,
+"itemId": "explore_pin"
+},
+"TP1206": {
+"rule": "pin",
+"tp": 11232405,
+"itemId": "explore_pin"
+},
+"TP1207": {
+"rule": "pin",
+"tp": 11242411,
+"itemId": "explore_pin"
+},
+"TP1208": {
+"rule": "pin",
+"tp": 11212404,
+"itemId": "explore_pin"
+},
+"TP1209": {
+"rule": "pin",
+"tp": 11212405,
+"itemId": "explore_pin"
+},
+"TP1210": {
+"rule": "pin",
+"tp": 11212406,
+"itemId": "explore_pin"
+},
+"TP0301": {
+"rule": "pin",
+"tp": 11132401,
+"itemId": "explore_pin"
+},
+"TP1501": {
+"rule": "pin",
+"tp": 61132401,
+"itemId": "explore_pin"
+},
+"TP1502": {
+"rule": "pin",
+"tp": 61132402,
+"itemId": "explore_pin"
+},
+"TP1503": {
+"rule": "pin",
+"tp": 61132403,
+"itemId": "explore_pin"
+},
+"TP0401": {
+"rule": "pin",
+"tp": 11112402,
+"itemId": "explore_pin"
+},
+"TP0402": {
+"rule": "pin",
+"tp": 11112401,
+"itemId": "explore_pin"
+},
+"TP0801": {
+"rule": "pin",
+"tp": 11252401,
+"itemId": "explore_pin"
+},
+"TP1101": {
+"rule": "pin",
+"tp": 11222402,
+"itemId": "explore_pin"
+},
+"TP1102": {
+"rule": "pin",
+"tp": 11222401,
+"itemId": "explore_pin"
+},
+"TP0601": {
+"rule": "pin",
+"tp": 11212401,
+"itemId": "explore_pin"
+},
+"TP0001": {
+"rule": "pin",
+"tp": 11412401,
+"itemId": "explore_pin"
+},
+"TP0002": {
+"rule": "pin",
+"tp": 11412403,
+"itemId": "explore_pin"
+},
+"TP1401": {
+"rule": "pin",
+"tp": 11412410,
+"itemId": "explore_pin"
+},
+"TP0101": {
+"rule": "pin",
+"tp": 11122401,
+"itemId": "explore_pin"
+},
+"TP0102": {
+"rule": "pin",
+"tp": 11422401,
+"itemId": "explore_pin"
+},
+"TP0103": {
+"rule": "pin",
+"tp": 11422402,
+"itemId": "explore_pin"
+},
+"TP1301": {
+"rule": "pin",
+"tp": 11422410,
+"itemId": "explore_pin"
+},
+"TP0201": {
+"rule": "pin",
+"tp": 11142402,
+"itemId": "explore_pin"
+},
+"TP0202": {
+"rule": "pin",
+"tp": 11142401,
+"itemId": "explore_pin"
+},
+"TP0501": {
+"rule": "pin",
+"tp": 11122402,
+"itemId": "explore_pin"
+},
+"TP1001": {
+"rule": "pin",
+"tp": 11232404,
+"itemId": "explore_pin"
+},
+"TP1002": {
+"rule": "pin",
+"tp": 11232401,
+"itemId": "explore_pin"
+},
+"TP0901": {
+"rule": "pin",
+"tp": 11242401,
+"itemId": "explore_pin"
+},
+"WG0802": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11251201
+],
+"itemId": "explore_wallgame"
+},
+"WG0801": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11251202
+],
+"itemId": "explore_wallgame"
+},
+"WG0803": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11251203
+],
+"itemId": "explore_wallgame"
+},
+"DZ0401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11110406
+],
+"itemId": "explore_danger"
+},
+"PG1101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11221001
+],
+"itemId": "explore_grid"
+},
+"SZ0801": {
+"rule": "loot",
+"gameId": "107004",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"WG0101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11421201
+],
+"itemId": "explore_wallgame"
+},
+"WG0102": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11421202
+],
+"itemId": "explore_wallgame"
+},
+"WG0103": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11421203
+],
+"itemId": "explore_wallgame"
+},
+"BO0301": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11130901
+],
+"itemId": "explore_boss"
+},
+"PR1101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11224601
+],
+"itemId": "explore_restart"
+},
+"SS0901": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11241501
+],
+"itemId": "explore_scene"
+},
+"DZ0302": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11130401
+],
+"itemId": "explore_danger"
+},
+"DZ0303": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11130402
+],
+"itemId": "explore_danger"
+},
+"DZ0304": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11130403
+],
+"itemId": "explore_danger"
+},
+"DZ1502": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11130408
+],
+"itemId": "explore_danger"
+},
+"ET0101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11420201
+],
+"itemId": "explore_erosion"
+},
+"PG0903": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11241002
+],
+"itemId": "explore_grid"
+},
+"PG0902": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11241003
+],
+"itemId": "explore_grid"
+},
+"SS0001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411501
+],
+"itemId": "explore_scene"
+},
+"WG0503": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121201
+],
+"itemId": "explore_wallgame"
+},
+"WG0505": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121202
+],
+"itemId": "explore_wallgame"
+},
+"WG0502": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121203
+],
+"itemId": "explore_wallgame"
+},
+"WG0504": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121204
+],
+"itemId": "explore_wallgame"
+},
+"WG0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121205
+],
+"itemId": "explore_wallgame"
+},
+"PR0902": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11244601
+],
+"itemId": "explore_restart"
+},
+"PR0903": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11244602
+],
+"itemId": "explore_restart"
+},
+"PG0001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411003
+],
+"itemId": "explore_grid"
+},
+"SS0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261501
+],
+"itemId": "explore_scene"
+},
+"SS0702": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261502
+],
+"itemId": "explore_scene"
+},
+"SZ0502": {
+"rule": "loot",
+"gameId": "104040",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"PG0705": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261001
+],
+"itemId": "explore_grid"
+},
+"PG0702": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261002
+],
+"itemId": "explore_grid"
+},
+"PG0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261003
+],
+"itemId": "explore_grid"
+},
+"PG0703": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261004
+],
+"itemId": "explore_grid"
+},
+"SS0402": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111501
+],
+"itemId": "explore_scene"
+},
+"SS0401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111502
+],
+"itemId": "explore_scene"
+},
+"WG0203": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141201
+],
+"itemId": "explore_wallgame"
+},
+"WG0202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141202
+],
+"itemId": "explore_wallgame"
+},
+"WG0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141203
+],
+"itemId": "explore_wallgame"
+},
+"PR0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11264601
+],
+"itemId": "explore_restart"
+},
+"PR0702": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11264602
+],
+"itemId": "explore_restart"
+},
+"PR0703": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11264603
+],
+"itemId": "explore_restart"
+},
+"SZ0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11140701
+],
+"itemId": "explore_suspect"
+},
+"DZ1002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11230303
+],
+"itemId": "explore_danger"
+},
+"RR0102": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+10001505
+],
+"itemId": "explore_repair"
+},
+"EG1101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11221101
+],
+"itemId": "explore_doorlock"
+},
+"SS0302": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131502
+],
+"itemId": "explore_scene"
+},
+"RR0104": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11421303
+],
+"itemId": "explore_repair"
+},
+"PG0301": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131001
+],
+"itemId": "explore_grid"
+},
+"PG0302": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131002
+],
+"itemId": "explore_grid"
+},
+"PG0304": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131003
+],
+"itemId": "explore_grid"
+},
+"CL0503": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121802
+],
+"itemId": "explore_calibrate"
+},
+"CL0502": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121803
+],
+"itemId": "explore_calibrate"
+},
+"CL0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121804
+],
+"itemId": "explore_calibrate"
+},
+"BO0601": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11210901
+],
+"itemId": "explore_boss"
+},
+"EC1102": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11223702
+],
+"itemId": "explore_cell"
+},
+"EG0001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411101
+],
+"itemId": "explore_doorlock"
+},
+"DZ0602": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11210400
+],
+"itemId": "explore_danger"
+},
+"HR0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11120801
+],
+"itemId": "explore_rescue"
+},
+"CL0202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141801
+],
+"itemId": "explore_calibrate"
+},
+"CL0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141802
+],
+"itemId": "explore_calibrate"
+},
+"NM0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+25200301
+],
+"itemId": "explore_nightmare"
+},
+"BO1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11230901
+],
+"itemId": "explore_boss"
+},
+"HR0202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11140801
+],
+"itemId": "explore_rescue"
+},
+"HR0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11140803
+],
+"itemId": "explore_rescue"
+},
+"DZ1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11230404
+],
+"itemId": "explore_danger"
+},
+"EC0302": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11132101
+],
+"itemId": "explore_cell"
+},
+"WG1101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11221201
+],
+"itemId": "explore_wallgame"
+},
+"WG1102": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11221202
+],
+"itemId": "explore_wallgame"
+},
+"WG1103": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11221203
+],
+"itemId": "explore_wallgame"
+},
+"BO0801": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11250901
+],
+"itemId": "explore_boss"
+},
+"SZ1101": {
+"rule": "loot",
+"gameId": "112001",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"SZ1102": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11220702
+],
+"itemId": "explore_suspect"
+},
+"DZ0802": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11250401
+],
+"itemId": "explore_danger"
+},
+"DZ0803": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11250402
+],
+"itemId": "explore_danger"
+},
+"DZ0801": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11250403
+],
+"itemId": "explore_danger"
+},
+"BO0101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11420901
+],
+"itemId": "explore_boss"
+},
+"SS0602": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11211501
+],
+"itemId": "explore_scene"
+},
+"SS0601": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11211502
+],
+"itemId": "explore_scene"
+},
+"WG0901": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11241201
+],
+"itemId": "explore_wallgame"
+},
+"WG0902": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11241202
+],
+"itemId": "explore_wallgame"
+},
+"DZ0104": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11420403
+],
+"itemId": "explore_danger"
+},
+"PG0601": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9007,
+11211001
+],
+"itemId": "explore_grid"
+},
+"PG0603": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11211002
+],
+"itemId": "explore_grid"
+},
+"SZ0904": {
+"rule": "loot",
+"gameId": "111008",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"SZ0901": {
+"rule": "loot",
+"gameId": "111011",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"SZ0902": {
+"rule": "loot",
+"gameId": "111010",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"SZ0903": {
+"rule": "loot",
+"gameId": "111013",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"WG0001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411201
+],
+"itemId": "explore_wallgame"
+},
+"WG0002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411202
+],
+"itemId": "explore_wallgame"
+},
+"WG0003": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411203
+],
+"itemId": "explore_wallgame"
+},
+"EC0301": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11133701
+],
+"itemId": "explore_cell"
+},
+"PR0601": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11214601
+],
+"itemId": "explore_restart"
+},
+"PR0602": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11214602
+],
+"itemId": "explore_restart"
+},
+"SS1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231501
+],
+"itemId": "explore_scene"
+},
+"SZ0001": {
+"rule": "loot",
+"gameId": "106003",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"WG0704": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261201
+],
+"itemId": "explore_wallgame"
+},
+"CR0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11120402
+],
+"itemId": "explore_crisis"
+},
+"DZ0502": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11120403
+],
+"itemId": "explore_danger"
+},
+"DZ0506": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11120404
+],
+"itemId": "explore_danger"
+},
+"WG0706": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261205
+],
+"itemId": "explore_wallgame"
+},
+"WG0702": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261206
+],
+"itemId": "explore_wallgame"
+},
+"ET0001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11410201
+],
+"itemId": "explore_erosion"
+},
+"PG1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231002
+],
+"itemId": "explore_grid"
+},
+"PG1002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231003
+],
+"itemId": "explore_grid"
+},
+"PG1003": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231004
+],
+"itemId": "explore_grid"
+},
+"SZ0702": {
+"rule": "loot",
+"gameId": "101105",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"SZ0701": {
+"rule": "loot",
+"gameId": "101106",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"SZ0703": {
+"rule": "loot",
+"gameId": "101104",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"WG0403": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111201
+],
+"itemId": "explore_wallgame"
+},
+"WG0402": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111202
+],
+"itemId": "explore_wallgame"
+},
+"WG0401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111203
+],
+"itemId": "explore_wallgame"
+},
+"BO0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11140901
+],
+"itemId": "explore_boss"
+},
+"DZ0402": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11110403
+],
+"itemId": "explore_danger"
+},
+"PR1002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11234601
+],
+"itemId": "explore_restart"
+},
+"CE0101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9002
+],
+"itemId": "explore_cat"
+},
+"DZ0503": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9004
+],
+"itemId": "explore_danger"
+},
+"SS0801": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11251501
+],
+"itemId": "explore_scene"
+},
+"SS0802": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11251502
+],
+"itemId": "explore_scene"
+},
+"DZ0403": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11110402
+],
+"itemId": "explore_danger"
+},
+"PG0505": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9009
+],
+"itemId": "explore_grid"
+},
+"DZ0204": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11140402
+],
+"itemId": "explore_danger"
+},
+"PG0102": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9011
+],
+"itemId": "explore_grid"
+},
+"PG0103": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9012
+],
+"itemId": "explore_grid"
+},
+"EG0101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9013
+],
+"itemId": "explore_doorlock"
+},
+"EG0103": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9014
+],
+"itemId": "explore_doorlock"
+},
+"EG0102": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9015
+],
+"itemId": "explore_doorlock"
+},
+"EG0401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9017
+],
+"itemId": "explore_doorlock"
+},
+"PG0801": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11251002
+],
+"itemId": "explore_grid"
+},
+"DZ0301": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11130703
+],
+"itemId": "explore_danger"
+},
+"PG0504": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9020
+],
+"itemId": "explore_grid"
+},
+"PG0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9021
+],
+"itemId": "explore_grid"
+},
+"RR0101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9023
+],
+"itemId": "explore_repair"
+},
+"SS0301": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9028
+],
+"itemId": "explore_scene"
+},
+"PG0303": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9030
+],
+"itemId": "explore_grid"
+},
+"CL0504": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9031
+],
+"itemId": "explore_calibrate"
+},
+"HR0601": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9033
+],
+"itemId": "explore_rescue"
+},
+"HR1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11230301
+],
+"itemId": "explore_rescue"
+},
+"CR1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11233801
+],
+"itemId": "explore_crisis"
+},
+"CR0801": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11256001
+],
+"itemId": "explore_crisis"
+},
+"CR1501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11136001
+],
+"itemId": "explore_crisis"
+},
+"EC1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11233701
+],
+"itemId": "explore_cell"
+},
+"EC0401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11113701
+],
+"itemId": "explore_cell"
+},
+"DZ0004": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11410402
+],
+"itemId": "explore_danger"
+},
+"NM0301": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+25200401
+],
+"itemId": "explore_nightmare"
+},
+"NM1101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+25200201
+],
+"itemId": "explore_nightmare"
+},
+"SS0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121501
+],
+"itemId": "explore_scene"
+},
+"EG1503": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61131104
+],
+"itemId": "explore_doorlock"
+},
+"EG1501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61131105
+],
+"itemId": "explore_doorlock"
+},
+"EG1502": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61131106
+],
+"itemId": "explore_doorlock"
+},
+"NM0601": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+25200101
+],
+"itemId": "explore_nightmare"
+},
+"RR0001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411304
+],
+"itemId": "explore_repair"
+},
+"PG0506": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11121001
+],
+"itemId": "explore_grid"
+},
+"CR1301": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11420450
+],
+"itemId": "explore_crisis"
+},
+"CR0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11140450
+],
+"itemId": "explore_crisis"
+},
+"DZ1501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11130405
+],
+"itemId": "explore_danger"
+},
+"DZ1203": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61130401
+],
+"itemId": "explore_danger"
+},
+"EC0001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11413701
+],
+"itemId": "explore_cell"
+},
+"EC0101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11423701
+],
+"itemId": "explore_cell"
+},
+"EC0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11123701
+],
+"itemId": "explore_cell"
+},
+"NM0901": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+25200501
+],
+"itemId": "explore_nightmare"
+},
+"EC0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11143701
+],
+"itemId": "explore_cell"
+},
+"EC0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11263701
+],
+"itemId": "explore_cell"
+},
+"CL0401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111801
+],
+"itemId": "explore_calibrate"
+},
+"CL0403": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111802
+],
+"itemId": "explore_calibrate"
+},
+"CL0402": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111803
+],
+"itemId": "explore_calibrate"
+},
+"EC0801": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11253701
+],
+"itemId": "explore_cell"
+},
+"SS0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141501
+],
+"itemId": "explore_scene"
+},
+"SS0202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141502
+],
+"itemId": "explore_scene"
+},
+"EC0901": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11243701
+],
+"itemId": "explore_cell"
+},
+"EC0601": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11213701
+],
+"itemId": "explore_cell"
+},
+"WG1201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61131201
+],
+"itemId": "explore_wallgame"
+},
+"DZ1401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11410311
+],
+"itemId": "explore_danger"
+},
+"PG0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141001
+],
+"itemId": "explore_grid"
+},
+"PG0202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141002
+],
+"itemId": "explore_grid"
+},
+"PR1203": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61134602
+],
+"itemId": "explore_restart"
+},
+"PR1202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61134601
+],
+"itemId": "explore_restart"
+},
+"CE0401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9005
+],
+"itemId": "explore_cat"
+},
+"EG1201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61231101
+],
+"itemId": "explore_doorlock"
+},
+"DZ1202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61230402
+],
+"itemId": "explore_danger"
+},
+"DZ1201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61230401
+],
+"itemId": "explore_danger"
+},
+"SZ1201": {
+"rule": "loot",
+"gameId": "101153",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"PG0402": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111003
+],
+"itemId": "explore_grid"
+},
+"DZ0202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11140501
+],
+"itemId": "explore_danger"
+},
+"PR0901": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11244603
+],
+"itemId": "explore_restart"
+},
+"PG0704": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261005
+],
+"itemId": "explore_grid"
+},
+"DZ0601": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11210401
+],
+"itemId": "explore_danger"
+},
+"CL0302": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131801
+],
+"itemId": "explore_calibrate"
+},
+"CL0303": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131802
+],
+"itemId": "explore_calibrate"
+},
+"CL0305": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131803
+],
+"itemId": "explore_calibrate"
+},
+"CL0304": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131804
+],
+"itemId": "explore_calibrate"
+},
+"ET0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11260201
+],
+"itemId": "explore_erosion"
+},
+"DZ0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11110304
+],
+"itemId": "explore_danger"
+},
+"BO1101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11220901
+],
+"itemId": "explore_boss"
+},
+"WG0705": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261204
+],
+"itemId": "explore_wallgame"
+},
+"PG0401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11111002
+],
+"itemId": "explore_grid"
+},
+"PR1201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61234601
+],
+"itemId": "explore_restart"
+},
+"RM0801": {
+"rule": "observe",
+"observeId": "1001009",
+"itemId": "explore_rumor"
+},
+"DZ0505": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11110613
+],
+"itemId": "explore_danger"
+},
+"ET1101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11220201
+],
+"itemId": "explore_erosion"
+},
+"DZ0102": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9001,
+11420401
+],
+"itemId": "explore_danger"
+},
+"PG0003": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411002
+],
+"itemId": "explore_grid"
+},
+"PG0002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411001
+],
+"itemId": "explore_grid"
+},
+"PG0901": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11241001
+],
+"itemId": "explore_grid"
+},
+"DZ0702": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11260402
+],
+"itemId": "explore_danger"
+},
+"DZ0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11260401
+],
+"itemId": "explore_danger"
+},
+"EG0901": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11141103
+],
+"itemId": "explore_doorlock"
+},
+"PG0802": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11251001
+],
+"itemId": "explore_grid"
+},
+"BO0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11120702
+],
+"itemId": "explore_boss"
+},
+"WG0601": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11211201
+],
+"itemId": "explore_wallgame"
+},
+"WG0602": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11211202
+],
+"itemId": "explore_wallgame"
+},
+"DZ0103": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11420402
+],
+"itemId": "explore_danger"
+},
+"DZ0005": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11410405
+],
+"itemId": "explore_danger"
+},
+"BO0901": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11240901
+],
+"itemId": "explore_boss"
+},
+"WG0703": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261203
+],
+"itemId": "explore_wallgame"
+},
+"WG0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11261202
+],
+"itemId": "explore_wallgame"
+},
+"DZ0003": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11410401
+],
+"itemId": "explore_danger"
+},
+"PG1004": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231001
+],
+"itemId": "explore_grid"
+},
+"EC1101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11223701
+],
+"itemId": "explore_cell"
+},
+"DZ0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11140401
+],
+"itemId": "explore_danger"
+},
+"PR0802": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11252302
+],
+"itemId": "explore_restart"
+},
+"SZ0602": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11210701
+],
+"itemId": "explore_suspect"
+},
+"DZ0901": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11240401
+],
+"itemId": "explore_danger"
+},
+"DZ0902": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11240402
+],
+"itemId": "explore_danger"
+},
+"DZ0903": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11240403
+],
+"itemId": "explore_danger"
+},
+"DZ0904": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11240404
+],
+"itemId": "explore_danger"
+},
+"BO0001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11410901
+],
+"itemId": "explore_boss"
+},
+"SZ0601": {
+"rule": "loot",
+"gameId": "105035",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"NM1401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+25200601
+],
+"itemId": "explore_nightmare"
+},
+"RR0003": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411303
+],
+"itemId": "explore_repair"
+},
+"RR0002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411302
+],
+"itemId": "explore_repair"
+},
+"WG0302": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131201
+],
+"itemId": "explore_wallgame"
+},
+"WG0301": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11131202
+],
+"itemId": "explore_wallgame"
+},
+"WG1002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231201
+],
+"itemId": "explore_wallgame"
+},
+"WG1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231202
+],
+"itemId": "explore_wallgame"
+},
+"DZ0002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11410403
+],
+"itemId": "explore_danger"
+},
+"DZ0001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11410404
+],
+"itemId": "explore_danger"
+},
+"BO0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11260901
+],
+"itemId": "explore_boss"
+},
+"HR1002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11230801
+],
+"itemId": "explore_rescue"
+},
+"BO0401": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+9018
+],
+"itemId": "explore_boss"
+},
+"SZ1003": {
+"rule": "loot",
+"gameId": "100001",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"SZ1002": {
+"rule": "loot",
+"gameId": "100002",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"DZ1003": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11230703
+],
+"itemId": "explore_danger"
+},
+"SZ1001": {
+"rule": "loot",
+"gameId": "100003",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"DZ1004": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11230705
+],
+"itemId": "explore_danger"
+},
+"SZ1004": {
+"rule": "loot",
+"gameId": "100004",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"RR0004": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11411301
+],
+"itemId": "explore_repair"
+},
+"PR1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11234602
+],
+"itemId": "explore_restart"
+},
+"SZ0501": {
+"rule": "loot",
+"gameId": "104039",
+"unlocked": true,
+"itemId": "explore_suspect"
+},
+"PR0801": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11252301
+],
+"itemId": "explore_restart"
+},
+"SS1101": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11221501
+],
+"itemId": "explore_scene"
+},
+"EG1202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61231102
+],
+"itemId": "explore_doorlock"
+},
+"SZ0002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11410701
+],
+"itemId": "explore_suspect"
+},
+"SF1002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11234501
+],
+"itemId": "chest_safe"
+},
+"SF0501": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11124501
+],
+"itemId": "chest_safe"
+},
+"SF0004": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11414501
+],
+"itemId": "chest_safe"
+},
+"SF0102": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11424503
+],
+"itemId": "chest_safe"
+},
+"SF0303": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11134502
+],
+"itemId": "chest_safe"
+},
+"SF0302": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11134501
+],
+"itemId": "chest_safe"
+},
+"SF0402": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11114501
+],
+"itemId": "chest_safe"
+},
+"SF0604": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11214501
+],
+"itemId": "chest_safe"
+},
+"SF0003": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11414502
+],
+"itemId": "chest_safe"
+},
+"SF1202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61134501
+],
+"itemId": "chest_safe"
+},
+"SF0607": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11214502
+],
+"itemId": "chest_safe"
+},
+"SF0006": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11414503
+],
+"itemId": "chest_safe"
+},
+"SF0005": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11414504
+],
+"itemId": "chest_safe"
+},
+"SF1204": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61134503
+],
+"itemId": "chest_safe"
+},
+"SF0906": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11244501
+],
+"itemId": "chest_safe"
+},
+"SF0705": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11264502
+],
+"itemId": "chest_safe"
+},
+"SF1203": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61134502
+],
+"itemId": "chest_safe"
+},
+"SF0907": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11244502
+],
+"itemId": "chest_safe"
+},
+"SF0201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11144503
+],
+"itemId": "chest_safe"
+},
+"SF0701": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11264501
+],
+"itemId": "chest_safe"
+},
+"SF0803": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11254501
+],
+"itemId": "chest_safe"
+},
+"SF0105": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11424501
+],
+"itemId": "chest_safe"
+},
+"SF1103": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11224502
+],
+"itemId": "chest_safe"
+},
+"SF0707": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11264503
+],
+"itemId": "chest_safe"
+},
+"SF0704": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11264504
+],
+"itemId": "chest_safe"
+},
+"SF0204": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11144505
+],
+"itemId": "chest_safe"
+},
+"SF0206": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11144502
+],
+"itemId": "chest_safe"
+},
+"SF0202": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11144504
+],
+"itemId": "chest_safe"
+},
+"SF1201": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61234501
+],
+"itemId": "chest_safe"
+},
+"SF0104": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11424502
+],
+"itemId": "chest_safe"
+},
+"SF1104": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11224501
+],
+"itemId": "chest_safe"
+},
+"EG1002": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231101
+],
+"itemId": "explore_doorlock"
+},
+"EG1001": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231102
+],
+"itemId": "explore_doorlock"
+},
+"EG1003": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11231103
+],
+"itemId": "explore_doorlock"
+},
+"EG0902": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11241101
+],
+"itemId": "explore_doorlock"
+},
+"EG0903": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11241102
+],
+"itemId": "explore_doorlock"
+},
+"EG1205": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61131101
+],
+"itemId": "explore_doorlock"
+},
+"EG1206": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61131102
+],
+"itemId": "explore_doorlock"
+},
+"EG1207": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61131103
+],
+"itemId": "explore_doorlock"
+},
+"EG1203": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61241101
+],
+"itemId": "explore_doorlock"
+},
+"EG1204": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61241102
+],
+"itemId": "explore_doorlock"
+},
+"EG1208": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61261101
+],
+"itemId": "explore_doorlock"
+},
+"EG1209": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+61261102
+],
+"itemId": "explore_doorlock"
+},
+"EF0401": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31001
+],
+"itemId": "errand_follow"
+},
+"ER0401": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31009
+],
+"itemId": "errand_talk"
+},
+"ER0402": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31015
+],
+"itemId": "errand_talk"
+},
+"ER0201": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31046
+],
+"itemId": "errand_talk"
+},
+"EA0201": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31063
+],
+"itemId": "errand_arrival"
+},
+"ER0301": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31037
+],
+"itemId": "errand_talk"
+},
+"EA0501": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31004
+],
+"itemId": "errand_arrival"
+},
+"EA0502": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31028
+],
+"itemId": "errand_arrival"
+},
+"ER1001": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31106
+],
+"itemId": "errand_talk"
+},
+"ER1002": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31122
+],
+"itemId": "errand_talk"
+},
+"ER0801": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31083
+],
+"itemId": "errand_talk"
+},
+"EA0901": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31033
+],
+"itemId": "errand_arrival"
+},
+"ER0901": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31081
+],
+"itemId": "errand_talk"
+},
+"ER0902": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31110
+],
+"itemId": "errand_talk"
+},
+"EA0701": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31031
+],
+"itemId": "errand_arrival"
+},
+"EF0701": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31032,
+31136
+],
+"itemId": "errand_follow"
+},
+"ER0601": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31002
+],
+"itemId": "errand_talk"
+},
+"EA0001": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31084
+],
+"itemId": "errand_arrival"
+},
+"ER0001": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31086
+],
+"itemId": "errand_talk"
+},
+"EF0001": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31111,
+31112
+],
+"itemId": "errand_follow"
+},
+"EF0101": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31017
+],
+"itemId": "errand_follow"
+},
+"ER0101": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+31109
+],
+"itemId": "errand_talk"
+},
+"AT0401": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80401,
+80406,
+80407
+],
+"itemId": "anecdote_talk"
+},
+"AT0402": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80807,
+80808,
+80819
+],
+"itemId": "anecdote_talk"
+},
+"AT0403": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80901,
+80903,
+80904,
+80905,
+80906,
+80907,
+80909,
+80910
+],
+"itemId": "anecdote_talk"
+},
+"AT0404": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+81201,
+81206,
+81207
+],
+"itemId": "anecdote_talk"
+},
+"AT0501": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80431,
+80433,
+80436,
+80437
+],
+"itemId": "anecdote_talk"
+},
+"AT0502": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80501,
+80502,
+80503,
+80504,
+80505,
+80508
+],
+"itemId": "anecdote_talk"
+},
+"AA0501": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80801
+],
+"itemId": "anecdote_arrival"
+},
+"AT0503": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+81401,
+81402,
+81403,
+81404,
+81405,
+81406,
+81407,
+81408,
+81409,
+81410,
+81411
+],
+"itemId": "anecdote_talk"
+},
+"AG0301": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80814,
+80817,
+80818
+],
+"itemId": "anecdote_guide"
+},
+"AG0302": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+81501,
+81513,
+81514
+],
+"itemId": "anecdote_guide"
+},
+"AT0201": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80461,
+80462,
+80463,
+80464,
+80467,
+80469
+],
+"itemId": "anecdote_talk"
+},
+"AT0202": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+81602,
+81606,
+81607,
+81608,
+81609,
+81610
+],
+"itemId": "anecdote_talk"
+},
+"AA0601": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80301,
+80397,
+80398
+],
+"itemId": "anecdote_arrival"
+},
+"AT0601": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80351
+],
+"itemId": "anecdote_talk"
+},
+"AT0602": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80601,
+80602,
+80603,
+80604,
+80605,
+80606,
+80607,
+80608,
+80609,
+80610,
+80613
+],
+"itemId": "anecdote_talk"
+},
+"AT0701": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+80701,
+80702,
+80703
+],
+"itemId": "anecdote_talk"
+},
+"AT0001": {
+"rule": "task",
+"set": "fin1",
+"tasks": [
+81301,
+81308,
+81309
+],
+"itemId": "anecdote_talk"
+},
+"RM0501": {
+"rule": "observe",
+"observeId": "1001004",
+"itemId": "explore_rumor"
+},
+"RM0502": {
+"rule": "observe",
+"observeId": "1001005",
+"itemId": "explore_rumor"
+},
+"RM0503": {
+"rule": "observe",
+"observeId": "1001006",
+"itemId": "explore_rumor"
+},
+"RM0504": {
+"rule": "observe",
+"observeId": "1001007",
+"itemId": "explore_rumor"
+},
+"RM0901": {
+"rule": "observe",
+"observeId": "1001012",
+"itemId": "explore_rumor"
+},
+"RM0902": {
+"rule": "observe",
+"observeId": "1001013",
+"itemId": "explore_rumor"
+},
+"RM0903": {
+"rule": "observe",
+"observeId": "1001014",
+"itemId": "explore_rumor"
+},
+"RM0904": {
+"rule": "observe",
+"observeId": "1001015",
+"itemId": "explore_rumor"
+},
+"RM0905": {
+"rule": "observe",
+"observeId": "1001016",
+"itemId": "explore_rumor"
+},
+"RM0906": {
+"rule": "observe",
+"observeId": "1001017",
+"itemId": "explore_rumor"
+},
+"RM0907": {
+"rule": "observe",
+"observeId": "1001018",
+"itemId": "explore_rumor"
+},
+"RM0908": {
+"rule": "observe",
+"observeId": "1001019",
+"itemId": "explore_rumor"
+},
+"RM0909": {
+"rule": "observe",
+"observeId": "1001020",
+"itemId": "explore_rumor"
+},
+"RM0910": {
+"rule": "observe",
+"observeId": "1001021",
+"itemId": "explore_rumor"
+},
+"RM0911": {
+"rule": "observe",
+"observeId": "1001022",
+"itemId": "explore_rumor"
+},
+"RM0912": {
+"rule": "observe",
+"observeId": "1001023",
+"itemId": "explore_rumor"
+},
+"RM0701": {
+"rule": "observe",
+"observeId": "1001030",
+"itemId": "explore_rumor"
+},
+"RM0702": {
+"rule": "observe",
+"observeId": "1001031",
+"itemId": "explore_rumor"
+},
+"RM0703": {
+"rule": "observe",
+"observeId": "1001032",
+"itemId": "explore_rumor"
+},
+"RM0704": {
+"rule": "observe",
+"observeId": "1001033",
+"itemId": "explore_rumor"
+},
+"RM0705": {
+"rule": "observe",
+"observeId": "1001034",
+"itemId": "explore_rumor"
+},
+"RM0706": {
+"rule": "observe",
+"observeId": "1001035",
+"itemId": "explore_rumor"
+},
+"RM0707": {
+"rule": "observe",
+"observeId": "1001036",
+"itemId": "explore_rumor"
+},
+"RM1101": {
+"rule": "observe",
+"observeId": "1001037",
+"itemId": "explore_rumor"
+},
+"RM1102": {
+"rule": "observe",
+"observeId": "1001038",
+"itemId": "explore_rumor"
+},
+"RM1103": {
+"rule": "observe",
+"observeId": "1001039",
+"itemId": "explore_rumor"
+},
+"RM1104": {
+"rule": "observe",
+"observeId": "1001040",
+"itemId": "explore_rumor"
+},
+"RM1105": {
+"rule": "observe",
+"observeId": "1001041",
+"itemId": "explore_rumor"
+},
+"RM1106": {
+"rule": "observe",
+"observeId": "1001042",
+"itemId": "explore_rumor"
+},
+"RM1107": {
+"rule": "observe",
+"observeId": "1001043",
+"itemId": "explore_rumor"
+},
+"RM0101": {
+"rule": "observe",
+"observeId": "1010004",
+"itemId": "explore_rumor"
+},
+"RM0102": {
+"rule": "observe",
+"observeId": "1010005",
+"itemId": "explore_rumor"
+},
+"RM0505": {
+"rule": "observe",
+"observeId": "1010006",
+"itemId": "explore_rumor"
+},
+"RM0401": {
+"rule": "observe",
+"observeId": "1010007",
+"itemId": "explore_rumor"
+},
+"RM0506": {
+"rule": "observe",
+"observeId": "1010010",
+"itemId": "explore_rumor"
+},
+"RM0507": {
+"rule": "observe",
+"observeId": "1010011",
+"itemId": "explore_rumor"
+},
+"RM0508": {
+"rule": "observe",
+"observeId": "1010015",
+"itemId": "explore_rumor"
+},
+"RM0509": {
+"rule": "observe",
+"observeId": "1010016",
+"itemId": "explore_rumor"
+},
+"RM0402": {
+"rule": "observe",
+"observeId": "1010017",
+"itemId": "explore_rumor"
+},
+"RM0510": {
+"rule": "observe",
+"observeId": "1010019",
+"itemId": "explore_rumor"
+},
+"RM0511": {
+"rule": "observe",
+"observeId": "1010020",
+"itemId": "explore_rumor"
+},
+"RM0403": {
+"rule": "observe",
+"observeId": "1010021",
+"itemId": "explore_rumor"
+},
+"RM0512": {
+"rule": "observe",
+"observeId": "1010022",
+"itemId": "explore_rumor"
+},
+"RM0513": {
+"rule": "observe",
+"observeId": "1010023",
+"itemId": "explore_rumor"
+},
+"RM0514": {
+"rule": "observe",
+"observeId": "1010025",
+"itemId": "explore_rumor"
+},
+"RM0515": {
+"rule": "observe",
+"observeId": "1010026",
+"itemId": "explore_rumor"
+},
+"RM0516": {
+"rule": "observe",
+"observeId": "1010027",
+"itemId": "explore_rumor"
+},
+"RM0404": {
+"rule": "observe",
+"observeId": "1010028",
+"itemId": "explore_rumor"
+},
+"RM0517": {
+"rule": "observe",
+"observeId": "1010036",
+"itemId": "explore_rumor"
+},
+"RM0518": {
+"rule": "observe",
+"observeId": "1010037",
+"itemId": "explore_rumor"
+},
+"RM0103": {
+"rule": "observe",
+"observeId": "1010039",
+"itemId": "explore_rumor"
+},
+"RM0104": {
+"rule": "observe",
+"observeId": "1010040",
+"itemId": "explore_rumor"
+},
+"RM0105": {
+"rule": "observe",
+"observeId": "1010041",
+"itemId": "explore_rumor"
+},
+"RM0106": {
+"rule": "observe",
+"observeId": "1010042",
+"itemId": "explore_rumor"
+},
+"RM0107": {
+"rule": "observe",
+"observeId": "1010043",
+"itemId": "explore_rumor"
+},
+"RM0108": {
+"rule": "observe",
+"observeId": "1010044",
+"itemId": "explore_rumor"
+},
+"RM1108": {
+"rule": "observe",
+"observeId": "1010045",
+"itemId": "explore_rumor"
+},
+"RM1109": {
+"rule": "observe",
+"observeId": "1010046",
+"itemId": "explore_rumor"
+},
+"RM1110": {
+"rule": "observe",
+"observeId": "1010047",
+"itemId": "explore_rumor"
+},
+"RM1111": {
+"rule": "observe",
+"observeId": "1010052",
+"itemId": "explore_rumor"
+},
+"RM0519": {
+"rule": "observe",
+"observeId": "1010059",
+"itemId": "explore_rumor"
+},
+"RM0301": {
+"rule": "observe",
+"observeId": "1010064",
+"itemId": "explore_rumor"
+},
+"RM0601": {
+"rule": "observe",
+"observeId": "1010065",
+"itemId": "explore_rumor"
+},
+"RM0201": {
+"rule": "observe",
+"observeId": "1010068",
+"itemId": "explore_rumor"
+},
+"RM0302": {
+"rule": "observe",
+"observeId": "1010069",
+"itemId": "explore_rumor"
+},
+"RM0202": {
+"rule": "observe",
+"observeId": "1010070",
+"itemId": "explore_rumor"
+},
+"RM0203": {
+"rule": "observe",
+"observeId": "1010071",
+"itemId": "explore_rumor"
+},
+"RM0520": {
+"rule": "observe",
+"observeId": "1010074",
+"itemId": "explore_rumor"
+},
+"RM0602": {
+"rule": "observe",
+"observeId": "1010076",
+"itemId": "explore_rumor"
+},
+"RM0603": {
+"rule": "observe",
+"observeId": "1010077",
+"itemId": "explore_rumor"
+},
+"RM0604": {
+"rule": "observe",
+"observeId": "1001029",
+"itemId": "explore_rumor"
+},
+"RM0605": {
+"rule": "observe",
+"observeId": "1010081",
+"itemId": "explore_rumor"
+},
+"RM0109": {
+"rule": "observe",
+"observeId": "1010082",
+"itemId": "explore_rumor"
+},
+"RM0110": {
+"rule": "observe",
+"observeId": "1010083",
+"itemId": "explore_rumor"
+},
+"RM0111": {
+"rule": "observe",
+"observeId": "1010039",
+"itemId": "explore_rumor"
+},
+"RM0112": {
+"rule": "observe",
+"observeId": "1010085",
+"itemId": "explore_rumor"
+},
+"RM0113": {
+"rule": "observe",
+"observeId": "1010086",
+"itemId": "explore_rumor"
+},
+"RM0114": {
+"rule": "observe",
+"observeId": "1010087",
+"itemId": "explore_rumor"
+},
+"RM0115": {
+"rule": "observe",
+"observeId": "1010088",
+"itemId": "explore_rumor"
+},
+"RM0116": {
+"rule": "observe",
+"observeId": "1010089",
+"itemId": "explore_rumor"
+},
+"RM0117": {
+"rule": "observe",
+"observeId": "1010090",
+"itemId": "explore_rumor"
+},
+"RM0606": {
+"rule": "observe",
+"observeId": "1010093",
+"itemId": "explore_rumor"
+},
+"RM0607": {
+"rule": "observe",
+"observeId": "1010075",
+"itemId": "explore_rumor"
+},
+"RM0608": {
+"rule": "observe",
+"observeId": "1010240",
+"itemId": "explore_rumor"
+},
+"RM0609": {
+"rule": "observe",
+"observeId": "1010241",
+"itemId": "explore_rumor"
+},
+"RM0303": {
+"rule": "observe",
+"observeId": "1010242",
+"itemId": "explore_rumor"
+},
+"RM0304": {
+"rule": "observe",
+"observeId": "1010243",
+"itemId": "explore_rumor"
+},
+"RM0305": {
+"rule": "observe",
+"observeId": "1010244",
+"itemId": "explore_rumor"
+},
+"RM0306": {
+"rule": "observe",
+"observeId": "1010245",
+"itemId": "explore_rumor"
+},
+"RM0307": {
+"rule": "observe",
+"observeId": "1010246",
+"itemId": "explore_rumor"
+},
+"RM0204": {
+"rule": "observe",
+"observeId": "1010247",
+"itemId": "explore_rumor"
+},
+"RM0205": {
+"rule": "observe",
+"observeId": "1010248",
+"itemId": "explore_rumor"
+},
+"RM0206": {
+"rule": "observe",
+"observeId": "1010249",
+"itemId": "explore_rumor"
+},
+"RM0207": {
+"rule": "observe",
+"observeId": "1010250",
+"itemId": "explore_rumor"
+},
+"RM0118": {
+"rule": "observe",
+"observeId": "1010251",
+"itemId": "explore_rumor"
+},
+"RM1112": {
+"rule": "observe",
+"observeId": "1010252",
+"itemId": "explore_rumor"
+},
+"RM0708": {
+"rule": "observe",
+"observeId": "1010253",
+"itemId": "explore_rumor"
+},
+"RM0709": {
+"rule": "observe",
+"observeId": "1010254",
+"itemId": "explore_rumor"
+},
+"RM1113": {
+"rule": "observe",
+"observeId": "1010256",
+"itemId": "explore_rumor"
+},
+"RM0001": {
+"rule": "observe",
+"observeId": "1010257",
+"itemId": "explore_rumor"
+},
+"RM0802": {
+"rule": "observe",
+"observeId": "1010258",
+"itemId": "explore_rumor"
+},
+"RM0803": {
+"rule": "observe",
+"observeId": "1010259",
+"itemId": "explore_rumor"
+},
+"RM0804": {
+"rule": "observe",
+"observeId": "1010260",
+"itemId": "explore_rumor"
+},
+"RM1114": {
+"rule": "observe",
+"observeId": "1010261",
+"itemId": "explore_rumor"
+},
+"RM0002": {
+"rule": "observe",
+"observeId": "1010262",
+"itemId": "explore_rumor"
+},
+"RM0003": {
+"rule": "observe",
+"observeId": "1010263",
+"itemId": "explore_rumor"
+},
+"RM0308": {
+"rule": "observe",
+"observeId": "1010264",
+"itemId": "explore_rumor"
+},
+"RM0208": {
+"rule": "observe",
+"observeId": "1010265",
+"itemId": "explore_rumor"
+},
+"RM0309": {
+"rule": "observe",
+"observeId": "1010268",
+"itemId": "explore_rumor"
+},
+"RM0521": {
+"rule": "observe",
+"observeId": "1010271",
+"itemId": "explore_rumor"
+},
+"RM0522": {
+"rule": "observe",
+"observeId": "1010272",
+"itemId": "explore_rumor"
+},
+"RM0523": {
+"rule": "observe",
+"observeId": "1010273",
+"itemId": "explore_rumor"
+},
+"RM0524": {
+"rule": "observe",
+"observeId": "1010274",
+"itemId": "explore_rumor"
+},
+"RM0209": {
+"rule": "observe",
+"observeId": "1010285",
+"itemId": "explore_rumor"
+},
+"RM0210": {
+"rule": "observe",
+"observeId": "1010286",
+"itemId": "explore_rumor"
+},
+"RM0211": {
+"rule": "observe",
+"observeId": "1010287",
+"itemId": "explore_rumor"
+},
+"RM0212": {
+"rule": "observe",
+"observeId": "1010288",
+"itemId": "explore_rumor"
+},
+"RM0213": {
+"rule": "observe",
+"observeId": "1010289",
+"itemId": "explore_rumor"
+},
+"RM0214": {
+"rule": "observe",
+"observeId": "1010290",
+"itemId": "explore_rumor"
+},
+"RM0215": {
+"rule": "observe",
+"observeId": "1010291",
+"itemId": "explore_rumor"
+},
+"RM0216": {
+"rule": "observe",
+"observeId": "1010292",
+"itemId": "explore_rumor"
+},
+"RM0217": {
+"rule": "observe",
+"observeId": "1010293",
+"itemId": "explore_rumor"
+},
+"RM0310": {
+"rule": "observe",
+"observeId": "1010294",
+"itemId": "explore_rumor"
+},
+"RM1001": {
+"rule": "observe",
+"observeId": "1010295",
+"itemId": "explore_rumor"
+},
+"RM1002": {
+"rule": "observe",
+"observeId": "1010296",
+"itemId": "explore_rumor"
+},
+"RM1003": {
+"rule": "observe",
+"observeId": "1010297",
+"itemId": "explore_rumor"
+},
+"RM1004": {
+"rule": "observe",
+"observeId": "1010298",
+"itemId": "explore_rumor"
+},
+"RM1005": {
+"rule": "observe",
+"observeId": "1010299",
+"itemId": "explore_rumor"
+},
+"SF0401": {
+"rule": "loot",
+"gameId": "103012",
+"itemId": "chest_safe"
+},
+"SF0103": {
+"rule": "loot",
+"gameId": "109077",
+"itemId": "chest_safe"
+},
+"SF1301": {
+"rule": "task",
+"set": "fin2",
+"tasks": [
+11424504
+],
+"itemId": "chest_safe"
+}
+}

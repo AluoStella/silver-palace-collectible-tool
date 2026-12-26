@@ -1,0 +1,26 @@
+# 运行时生成：浏览器独立配置（可能含 Cookie / 登录态 / 浏览记录）、日志与缓存
+cache/
+# 个人游戏进度导出（运行时产物）
+exports/
+
+# 第三方地图站点（Gucia Library 上游产物，体积约 178MB；按 docs/README.md 本地部署说明获取）
+gucia_map/
+
+# 发布产物：请用 Releases 分发，不提交仓库
+*.exe
+*.exe.old*
+
+# 更新流程产生的待填清单（填完合并进 master_map.json 后即可删除）
+app/pending_map.json
+
+# 构建产物
+app/build/
+app/dist/
+__pycache__/
+*.pyc
+
+# 发布构建产物（GitHub Releases 资产由 CI 生成）
+/dist/
+.venv/
+venv/
+.pytest_cache/

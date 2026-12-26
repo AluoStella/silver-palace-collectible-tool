@@ -1,0 +1,35 @@
+name: 功能建议
+description: 提出新功能、体验优化或点位 / 地图相关建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出建议！请先简单描述使用场景，帮助判断优先级。
+        注意：本工具坚持只读原则，不接受注入、修改游戏、绕过反作弊或模拟键鼠的方案。
+  - type: textarea
+    id: background
+    attributes:
+      label: 使用场景 / 想解决的问题
+      description: 你当时在做什么？现在哪里不方便？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的行为 / 方案
+      description: 如果有具体想法可以写出来；没有也可以只写期望效果
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的其他方式或补充信息（可选）
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 该建议不涉及修改游戏文件 / 内存、注入代码、模拟键鼠或绕过反作弊
+          required: true

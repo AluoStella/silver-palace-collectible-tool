@@ -1,0 +1,71 @@
+name: Bug 反馈
+description: 报告使用中遇到的问题（请勿提交账号、密码等敏感信息）
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请确认已经阅读 [使用教程](docs/使用教程.md) 与 [README](README.md)，并尽量提供可复现的步骤。
+        **请勿填写游戏账号、密码、真实姓名或未脱敏的本机路径。**
+  - type: input
+    id: tool_version
+    attributes:
+      label: 工具版本
+      description: 首页底部或 `白银之城收集状态工具.exe --version` 输出
+      placeholder: "例如 v1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: game_version
+    attributes:
+      label: 游戏版本
+      description: 游戏内显示版本 / 平台（例如 1.0.0.36，TapTap PC 国服）
+      placeholder: "例如 1.0.0.36 / TapTap PC 国服"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题涉及的功能
+      options:
+        - 读取进度 / 导出 JSON
+        - 自动同步 / 本地地图
+        - 悬浮地图（跟随 / 缩放 / 路线 / 刷新）
+        - 本地地图部署与自动更新
+        - 设置 / 新手引导 / 界面
+        - 命令行 / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请按 1、2、3 写出操作顺序；如果是偶发问题，请说明大约频率和当时所在场景（大世界 / 室内 / 战斗 / 切图等）
+      placeholder: |
+        1. 启动游戏并进入城内...
+        2. 点击...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: 预期结果与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关日志 / 截图（可选，请先脱敏）
+      description: 可附 `cache/ui.log` 相关片段、截图或录屏；请移除本机路径、用户名、账号等信息
+      render: text
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已确认没有包含账号、密码、本机路径等敏感信息
+          required: true
+        - label: 我理解本工具是非官方只读工具，不涉及反作弊绕过或游戏修改
+          required: true
