@@ -78,7 +78,7 @@ git push -u origin main
 
 ### Releases / Tags
 
-首个版本：
+第一次发布：
 
 ```bat
 git tag -a v1.0.0 -m "v1.0.0"
@@ -114,7 +114,7 @@ UPDATE_REPO = "<owner>/silver-palace-collectible-tool"
 
 - 该仓库已公开发布 Release，Release tag 形如 `v1.0.1`（版本号高于 `APP_VERSION` 时首页显示「工具新版 vX → 前往下载」）。
 - 仅使用 GitHub 公开 Releases API，不需要 Token；只提示，不自动下载 / 安装（下载页即 Release 页面）。
-- 修改后重新构建并发布新 exe；旧版本用户若仍为空白 `UPDATE_REPO` 则不会检查，建议首个公开版本就把 `UPDATE_REPO` 填好后再打 tag / 构建（或发布 v1.0.0 后立即更新）。
+- 修改后重新构建并发布新 exe；旧版本用户若仍为空白 `UPDATE_REPO` 则不会检查，建议第一次发布就把 `UPDATE_REPO` 填好后再打 tag / 构建（或者发完 v1.0.0 马上补上）。
 - 自更新第 2 档（自动下载 → SHA256 校验 → 替换 → 重启回滚）暂未实现，当前保持只提示 + 手动下载，避免安全风险；如需再做，单独设计并评审。
 
 ## 5. 后续发布流程
