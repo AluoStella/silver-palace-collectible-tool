@@ -3,6 +3,7 @@
 """把 dist/ 发布产物上传到当前标签对应的 GitHub Release（使用 Actions 内置 GITHUB_TOKEN，无需额外 Secrets）。
 需要环境变量：GITHUB_TOKEN、GITHUB_REPOSITORY、GITHUB_REF_NAME（标签名）。
 显式按原始文件名上传，确保中文文件名（白银之城收集状态工具.exe / .zip）不变为 default.*。"""
+import hashlib
 import json
 import os
 import sys
@@ -13,7 +14,20 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
 API = "https://api.github.com"
-FILES = ["白银之城收集状态工具.exe", "白银之城收集状态工具.zip", "SHA256SUMS.txt"]
+# GitHub Releases 会抹掉非 ASCII 资产名（中文会变成 default.exe/default.zip），
+# 因此 Release 页资产用仓库英文名；本地文件与 zip 内部仍保留原始中文名。
+ASSETS = [
+    ("白银之城收集状态工具.exe", "silver-palace-collectible-tool.exe"),
+    ("白银之城收集状态工具.zip", "silver-palace-collectible-tool.zip"),
+]
+
+
+def _sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
 
 
 def _req(method, url, data=None, headers=None, raw=False):
@@ -47,10 +61,15 @@ def main():
     auth = {"Authorization": "Bearer " + token, "X-GitHub-Api-Version": "2022-11-28"}
     notes_path = os.path.join(DIST, "RELEASE_NOTES.md")
     body = open(notes_path, encoding="utf-8").read() if os.path.isfile(notes_path) else ("v" + tag)
-    for fn in FILES:
+    for fn, _remote in ASSETS:
         p = os.path.join(DIST, fn)
         if not os.path.isfile(p):
             raise SystemExit("missing release asset: " + p)
+    # 生成与 Release 页英文资产名一致的 SHA256SUMS.txt
+    sums_path = os.path.join(DIST, "SHA256SUMS.txt")
+    with open(sums_path, "w", encoding="utf-8", newline="\n") as f:
+        for fn, remote in ASSETS:
+            f.write("%s  %s\n" % (_sha256(os.path.join(DIST, fn)), remote))
 
     qtag = urllib.parse.quote(tag, safe="")
     rel = None
@@ -73,11 +92,11 @@ def main():
         _req("DELETE", "%s/repos/%s/releases/assets/%s" % (API, repo, a["id"]), headers=auth)
         print("deleted old asset", a.get("name"))
 
-    for fn in FILES:
-        p = os.path.join(DIST, fn)
+    uploads = [(os.path.join(DIST, fn), remote) for fn, remote in ASSETS] + [(sums_path, "SHA256SUMS.txt")]
+    for p, remote in uploads:
         data = open(p, "rb").read()
         url = "https://uploads.github.com/repos/%s/releases/%s/assets?name=%s" % (
-            repo, rel["id"], urllib.parse.quote(fn))
+            repo, rel["id"], urllib.parse.quote(remote))
         h = dict(auth)
         h["Content-Type"] = "application/octet-stream"
         h["Content-Length"] = str(len(data))

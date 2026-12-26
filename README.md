@@ -41,7 +41,7 @@
 ## 快速开始
 
 1. 启动游戏并进入城内，确认角色可以正常走动。
-2. 从本仓库 **Releases** 下载 `白银之城收集状态工具.exe`，双击并在 UAC 弹窗点「是」。
+2. 从本仓库 **Releases** 下载 Windows 版本（GitHub 会把中文资产名规范为英文：`silver-palace-collectible-tool.exe` / `.zip`；zip 内仍是原始中文文件名，下载后可自行改回 `白银之城收集状态工具.exe`，不影响使用），双击并在 UAC 弹窗点「是」。
 3. 首页显示已收集数量 → `exports/` 生成进度 JSON；在 Gucia Library「设置 → 进度管理 → 导入进度」选择它即可。
 
 - 适配游戏：**《白银之城》1.0.0.36（Patch 21，TapTap PC 国服）**；系统：Windows 10 / 11。
